@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>VitalisRealm | Quizzes</title>
+
+    <!-- Quiz-specific stylesheet -->
+    <link rel="stylesheet" href="quiz.css">
+
+    <link rel="icon" type="image/png" href="logo.WebP">
+    
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER / NAVIGATION
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <!-- LOGO -->
+            <a
+                href="index.html"
+                class="site-logo"
+                aria-label="VitalisRealm Home"
+            >
+                <img
+                    src="logo.WebP"
+                    alt="VitalisRealm"
+                >
+            </a>
+
+
+            <!-- NAVIGATION -->
+            <nav
+                class="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a href="index.html">Home</a>
+
+                <a href="nutrition-hydration.html">
+                    Nutrition &amp; Hydration
+                </a>
+
+                <a href="workout.html">
+                    Workout
+                </a>
+
+                <a href="sleep-mentorship.html">
+                    Sleep &amp; Mentorship
+                </a>
+
+                <a href="posture-ergonomics.html">
+                    Posture &amp; Ergonomics
+                </a>
+
+                <a href="calculator.html">
+                    Calculator
+                </a>
+
+                <a
+                    href="quizzes.html"
+                    class="active"
+                    aria-current="page"
+                >
+                    Quizzes
+                </a>
+
+                <a href="about-contact.html">
+                    About &amp; Contact
+                </a>
+
+               
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="quiz-page">
+
+
+        <!-- =================================================
+             HERO / INTRODUCTION
+        ================================================== -->
+
+        <section class="quiz-hero">
+
+            <div class="quiz-hero-content">
+
+                <p class="quiz-eyebrow">
+                    TEST YOUR KNOWLEDGE
+                </p>
+
+                <h1>
+                    VitalisRealm Quizzes
+                </h1>
+
+                <p class="quiz-introduction">
+                    Challenge yourself, learn something new,
+                    and test your knowledge about healthy
+                    living and wellbeing.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CATEGORY SELECTION
+        ================================================== -->
+
+        <section
+            class="quiz-categories-section"
+            aria-labelledby="quiz-categories-title"
+        >
+
+            <div class="section-heading">
+
+                <p class="section-eyebrow">
+                    CHOOSE YOUR CHALLENGE
+                </p>
+
+                <h2 id="quiz-categories-title">
+                    Choose a Quiz
+                </h2>
+
+                <p>
+                    Select a category below, or choose Random
+                    to receive questions from different
+                    categories.
+                </p>
+
+            </div>
+
+
+            <div class="quiz-category-grid">
+
+
+                <!-- =========================================
+                     NUTRITION
+                ========================================== -->
+
+                <button
+                    type="button"
+                    class="quiz-category-card"
+                    data-category="nutrition"
+                >
+
+                    <div class="category-image-wrapper">
+
+                        <img
+                            src="image for nutri....WebP"
+                            alt="Nutrition quiz"
+                        >
+
+                    </div>
+
+                    <div class="category-card-content">
+
+                        <h3>
+                            Nutrition
+                        </h3>
+
+                        <p>
+                            Test your knowledge of healthy
+                            eating and nutrition.
+                        </p>
+
+                    </div>
+
+                </button>
+
+
+                <!-- =========================================
+                     HYDRATION
+                ========================================== -->
+
+                <button
+                    type="button"
+                    class="quiz-category-card"
+                    data-category="hydration"
+                >
+
+                    <div class="category-image-wrapper">
+
+                        <img
+                            src="image for hydra....WebP"
+                            alt="Hydration quiz"
+                        >
+
+                    </div>
+
+                    <div class="category-card-content">
+
+                        <h3>
+                            Hydration
+                        </h3>
+
+                        <p>
+                            See how much you know about
+                            hydration and healthy fluid habits.
+                        </p>
+
+                    </div>
+
+                </button>
+
+
+                <!-- =========================================
+                     WORKOUT
+                ========================================== -->
+
+                <button
+                    type="button"
+                    class="quiz-category-card"
+                    data-category="workout"
+                >
+
+                    <div class="category-image-wrapper">
+
+                        <img
+                            src="image for workout.WebP"
+                            alt="Workout quiz"
+                        >
+
+                    </div>
+
+                    <div class="category-card-content">
+
+                        <h3>
+                            Workout
+                        </h3>
+
+                        <p>
+                            Test your knowledge of exercise,
+                            fitness and recovery.
+                        </p>
+
+                    </div>
+
+                </button>
+
+
+                <!-- =========================================
+                     SLEEP
+                ========================================== -->
+
+                <button
+                    type="button"
+                    class="quiz-category-card"
+                    data-category="sleep"
+                >
+
+                    <div class="category-image-wrapper">
+
+                        <img
+                            src="image for sleep.WebP"
+                            alt="Sleep quiz"
+                        >
+
+                    </div>
+
+                    <div class="category-card-content">
+
+                        <h3>
+                            Sleep
+                        </h3>
+
+                        <p>
+                            Test what you know about healthy
+                            sleep and recovery.
+                        </p>
+
+                    </div>
+
+                </button>
+
+
+                <!-- =========================================
+                     POSTURE & ERGONOMICS
+                ========================================== -->
+
+                <button
+                    type="button"
+                    class="quiz-category-card"
+                    data-category="posture"
+                >
+
+                    <div class="category-image-wrapper">
+
+                        <img
+                            src="image for posture.WebP"
+                            alt="Posture image"
+                        >
+
+                    </div>
+
+                    <div class="category-card-content">
+
+                        <h3>
+                            Posture &amp; Ergonomics
+                        </h3>
+
+                        <p>
+                            Test your knowledge of posture,
+                            movement and ergonomics.
+                        </p>
+
+                    </div>
+
+                </button>
+
+
+                <!-- =========================================
+                     RANDOM
+                ========================================== -->
+
+                <button
+                    type="button"
+                    class="quiz-category-card random-category-card"
+                    data-category="random"
+                >
+
+                    <div class="category-image-wrapper">
+
+                        <img
+                            src="image for random.WebP"
+                            alt="Random quiz"
+                        >
+
+                    </div>
+
+                    <div class="category-card-content">
+
+                        <h3>
+                            Random
+                        </h3>
+
+                        <p>
+                            Mix it up with questions from
+                            different VitalisRealm categories.
+                        </p>
+
+                    </div>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             QUIZ SETTINGS
+        ================================================== -->
+
+        <section
+            class="quiz-settings-section"
+            aria-labelledby="quiz-settings-title"
+        >
+
+            <div class="section-heading">
+
+                <p class="section-eyebrow">
+                    CUSTOMIZE YOUR QUIZ
+                </p>
+
+                <h2 id="quiz-settings-title">
+                    Quiz Settings
+                </h2>
+
+                <p>
+                    Choose how many questions you want and
+                    select your preferred difficulty.
+                </p>
+
+            </div>
+
+
+            <div class="quiz-settings-panel">
+
+
+                <!-- QUESTION COUNT -->
+
+                <div class="setting-group">
+
+                    <label for="question-count">
+                        Number of Questions
+                    </label>
+
+                    <select id="question-count">
+
+                        <option value="5">
+                            5 Questions
+                        </option>
+
+                        <option
+                            value="10"
+                            selected
+                        >
+                            10 Questions
+                        </option>
+
+                        <option value="15">
+                            15 Questions
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- DIFFICULTY -->
+
+                <div class="setting-group">
+
+                    <label for="difficulty">
+                        Difficulty
+                    </label>
+
+                    <select id="difficulty">
+
+                        <option
+                            value="mixed"
+                            selected
+                        >
+                            Mixed
+                        </option>
+
+                        <option value="easy">
+                            Easy
+                        </option>
+
+                        <option value="medium">
+                            Medium
+                        </option>
+
+                        <option value="hard">
+                            Hard
+                        </option>
+
+                        <option value="tricky">
+                            Tricky
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- SELECTED CATEGORY -->
+
+            <div
+                id="selected-category-display"
+                class="selected-category-display"
+                aria-live="polite"
+            >
+                <span class="selected-category-label">
+                    Selected Category:
+                </span>
+
+                <strong id="selected-category-name">
+                    None
+                </strong>
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             QUIZ AREA
+        ================================================== -->
+
+        <section
+            id="quiz-section"
+            class="quiz-section"
+            hidden
+            aria-labelledby="active-quiz-title"
+        >
+
+            <!-- QUIZ TOP BAR -->
+
+            <div class="quiz-top-bar">
+
+                <div class="quiz-progress-wrapper">
+
+                    <span class="quiz-progress-label">
+                        Progress
+                    </span>
+
+                    <strong
+                        id="quiz-progress"
+                        class="quiz-progress"
+                    >
+                        Question 0 of 0
+                    </strong>
+
+                </div>
+
+
+                <div
+                    id="quiz-timer"
+                    class="quiz-timer"
+                    aria-live="polite"
+                >
+                    00:00
+                </div>
+
+            </div>
+
+
+            <!-- ACTIVE QUIZ -->
+
+            <div class="active-quiz-content">
+
+                <div class="active-quiz-heading">
+
+                    <p class="section-eyebrow">
+                        YOUR QUIZ
+                    </p>
+
+                    <h2 id="active-quiz-title">
+                        Answer the Question
+                    </h2>
+
+                </div>
+
+
+                <!-- QUESTION CONTAINER -->
+
+                <form
+                    id="quiz-form"
+                    class="quiz-form"
+                >
+
+                    <div
+                        id="questions-container"
+                        class="questions-container"
+                    >
+                        <!-- JavaScript inserts questions here -->
+                    </div>
+
+
+                    <!-- QUIZ ACTIONS -->
+
+                    <div class="quiz-actions">
+
+                        <button
+                            type="submit"
+                            id="submit-quiz"
+                            class="quiz-button primary-button"
+                        >
+                            Submit Answer
+                        </button>
+
+                        <button
+                            type="button"
+                            id="reset-quiz"
+                            class="quiz-button secondary-button"
+                        >
+                            Reset Quiz
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             RESULTS
+        ================================================== -->
+
+        <section
+            id="quiz-results"
+            class="quiz-results"
+            hidden
+            aria-labelledby="results-title"
+        >
+
+            <div class="results-container">
+
+
+                <!-- SCORE -->
+
+                <div
+                    id="score-circle"
+                    class="score-circle"
+                    aria-label="Quiz score"
+                >
+
+                    <div class="score-circle-inner">
+
+                        <span
+                            id="score-number"
+                            class="score-number"
+                        >
+                            0/0
+                        </span>
+
+                        <span class="score-label">
+                            Score
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RESULT MESSAGE -->
+
+                <div class="results-message">
+
+                    <p class="section-eyebrow">
+                        QUIZ COMPLETE
+                    </p>
+
+                    <h2 id="result-title">
+                        Great Job!
+                    </h2>
+
+                    <p id="feedback">
+                        Your feedback will appear here.
+                    </p>
+
+                </div>
+
+
+                <!-- ANSWER REVIEW -->
+
+                <div class="answer-review-section">
+
+                    <h3>
+                        Answer Review
+                    </h3>
+
+                    <div
+                        id="answer-review"
+                        class="answer-review"
+                    >
+                        <!-- JavaScript inserts answer review -->
+                    </div>
+
+                </div>
+
+
+                <!-- RESULT ACTIONS -->
+
+                <div class="results-actions">
+
+                    <button
+                        type="button"
+                        id="retake-quiz"
+                        class="quiz-button primary-button"
+                    >
+                        Retake Quiz
+                    </button>
+
+                    <button
+                        type="button"
+                        id="results-reset-quiz"
+                        class="quiz-button secondary-button"
+                    >
+                        Choose Another Quiz
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a
+                    href="index.html"
+                    class="footer-logo"
+                >
+
+                    <img
+                        src="logo.WebP"
+                        alt="VitalisRealm"
+                        width="40"
+                        height="20"
+                        
+                    >
+
+                </a>
+
+                <p>
+                    Learn. Move. Recover. Live better.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="nutrition-hydration.html">
+                    Nutrition &amp; Hydration
+                </a>
+
+                <a href="workout.html">
+                    Workout
+                </a>
+
+                <a href="sleep-mentorship.html">
+                    Sleep &amp; Mentorship
+                </a>
+
+                <a href="calculator.html">
+                    Calculator
+                </a>
+
+                <a href="quizzes.html">
+                    Quizzes
+                </a>
+
+                <a href="posture-ergonomics.html">
+                    Posture &amp; Ergonomics
+                </a>
+
+                 <a href="about-contact.html">
+                    About &amp; Contact
+                </a>
+
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 VitalisRealm. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="quiz.js"></script>
+
+   
+</body>
+</html>

@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VitalisRealm | Calculators</title>
+
+    <link rel="stylesheet" href="calculator.css">
+
+    <link rel="icon" type="image/png" href="logo.WebP">
+    
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header class="site-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="brand">
+
+                <img
+                    src="logo.WebP"
+                    alt="VitalisRealm Logo"
+                    class="brand-logo"
+                >
+
+                <div class="brand-text">
+                    <span class="brand-name">VITALIS<span>REALM</span></span>
+                    <small>Live Strong. Live Better.</small>
+                </div>
+
+            </a>
+
+
+            <nav class="main-navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="nutrition-hydration.html">
+                    Nutrition &amp; Hydration
+                </a>
+
+                <a href="workout.html">
+                    Workout
+                </a>
+
+                <a href="sleep-mentorship.html">
+                    Sleep &amp; Mentorship
+                </a>
+
+                <a href="posture-ergonomics.html">
+                    Posture &amp; Ergonomics
+                </a>
+
+                <a href="calculator.html" class="active">
+                    Calculator
+                </a>
+
+                <a href="quizzes.html">
+                    Quizzes
+                </a>
+
+                 <a href="about-contact.html">
+                    About &amp; Contact
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         CALCULATOR PAGE
+    ========================== -->
+
+    <main class="calculator-page">
+
+
+        <!-- Background calculator pattern -->
+
+        <div class="calculator-background" aria-hidden="true">
+
+            <span class="background-calculator calculator-one">+</span>
+            <span class="background-calculator calculator-two">÷</span>
+            <span class="background-calculator calculator-three">=</span>
+            <span class="background-calculator calculator-four">×</span>
+            <span class="background-calculator calculator-five">−</span>
+            <span class="background-calculator calculator-six">%</span>
+            <span class="background-calculator calculator-seven">+</span>
+            <span class="background-calculator calculator-eight">÷</span>
+            <span class="background-calculator calculator-nine">=</span>
+
+        </div>
+
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section class="calculator-hero">
+
+            <div class="hero-label">
+                VITALISREALM CALCULATORS
+            </div>
+
+            <h1>
+                Smart Tools for a
+                <span>Healthier You</span>
+            </h1>
+
+            <p>
+                Explore simple interactive tools designed to help you
+                understand your activity, fitness and everyday health.
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             CALCULATOR CARDS
+        ========================== -->
+
+        <section class="calculator-section">
+
+            <div class="section-heading">
+
+                <span class="section-number">01</span>
+
+                <div>
+                    <h2>Choose a Calculator</h2>
+
+                    <p>
+                        Select a tool below to get started.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- CALCULATOR WIDGET -->
+<div class="calculator-widget">
+
+    <!-- Calculator Button -->
+    <button class="calculator-open-btn" id="calculatorOpenBtn">
+        🧮 Mini Calculator
+    </button>
+
+    <!-- Calculator Popup -->
+    <div class="calculator-popup" id="calculatorPopup">
+
+        <div class="calculator-header">
+            <span>Mini Calculator</span>
+
+            <button class="calculator-close-btn" id="calculatorCloseBtn">
+                ×
+            </button>
+        </div>
+
+        <div class="calculator-display">
+            <div id="previous"></div>
+            <div id="current">0</div>
+        </div>
+
+        <div class="calculator-buttons">
+
+            <button onclick="clearCalculator()">C</button>
+            <button onclick="deleteNumber()">DEL</button>
+            <button onclick="chooseOperator('^')">xʸ</button>
+            <button onclick="chooseOperator('/')">÷</button>
+
+            <button onclick="appendNumber('7')">7</button>
+            <button onclick="appendNumber('8')">8</button>
+            <button onclick="appendNumber('9')">9</button>
+            <button onclick="chooseOperator('*')">×</button>
+
+            <button onclick="appendNumber('4')">4</button>
+            <button onclick="appendNumber('5')">5</button>
+            <button onclick="appendNumber('6')">6</button>
+            <button onclick="chooseOperator('-')">−</button>
+
+            <button onclick="appendNumber('1')">1</button>
+            <button onclick="appendNumber('2')">2</button>
+            <button onclick="appendNumber('3')">3</button>
+            <button onclick="chooseOperator('+')">+</button>
+
+            <button class="zero" onclick="appendNumber('0')">0</button>
+            <button onclick="appendNumber('.')">.</button>
+            <button onclick="calculate()">=</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+            <div class="calculator-grid">
+
+
+                <!-- =====================
+                     CARD 1
+                ====================== -->
+
+                <article class="calculator-card">
+
+                    <div class="calculator-image">
+
+                        <img
+                            src="drop.WebP"
+                            alt="Hydration calculator"
+                        >
+
+                        <div class="card-icon">
+                            💧
+                        </div>
+
+                    </div>
+
+                    <div class="calculator-card-content">
+
+                        <span class="card-number">01</span>
+
+                        <h3>Hydration Guide</h3>
+
+                        <p>
+                            Learn about hydration, fluids and healthy
+                            hydration habits.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="open-calculator"
+                            data-calculator="hydration"
+                        >
+                            Open Calculator
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================
+                     CARD 2
+                ====================== -->
+
+                <article class="calculator-card">
+
+                    <div class="calculator-image">
+
+                        <img
+                            src="hert.WebP"
+                            alt="Heart rate calculator"
+                        >
+
+                        <div class="card-icon">
+                            ❤️
+                        </div>
+
+                    </div>
+
+                    <div class="calculator-card-content">
+
+                        <span class="card-number">02</span>
+
+                        <h3>Heart Rate Zones</h3>
+
+                        <p>
+                            Explore heart-rate concepts and exercise
+                            intensity zones.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="open-calculator"
+                            data-calculator="heart-rate"
+                        >
+                            Open Calculator
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================
+                     CARD 3
+                ====================== -->
+
+                <article class="calculator-card">
+
+                    <div class="calculator-image">
+
+                        <img
+                            src="run.WebP"
+                            alt="Running pace calculator"
+                        >
+
+                        <div class="card-icon">
+                            🏃
+                        </div>
+
+                    </div>
+
+                    <div class="calculator-card-content">
+
+                        <span class="card-number">03</span>
+
+                        <h3>Running Pace</h3>
+
+                        <p>
+                            Calculate running pace and average speed
+                            from distance and time.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="open-calculator"
+                            data-calculator="pace"
+                        >
+                            Open Calculator
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================
+                     CARD 4
+                ====================== -->
+
+                <article class="calculator-card">
+
+                    <div class="calculator-image">
+
+                        <img
+                            src="time.WebP"
+                            alt="Workout timer"
+                        >
+
+                        <div class="card-icon">
+                            ⏱
+                        </div>
+
+                    </div>
+
+                    <div class="calculator-card-content">
+
+                        <span class="card-number">04</span>
+
+                        <h3>Workout Timer</h3>
+
+                        <p>
+                            Create work and rest intervals for your
+                            exercise sessions.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="open-calculator"
+                            data-calculator="timer"
+                        >
+                            Open Timer
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================
+                     CARD 5
+                ====================== -->
+
+                <article class="calculator-card">
+
+                    <div class="calculator-image">
+
+                        <img
+                            src="unit converter.WebP"
+                            alt="Fitness unit converter"
+                        >
+
+                        <div class="card-icon">
+                            🔄
+                        </div>
+
+                    </div>
+
+                    <div class="calculator-card-content">
+
+                        <span class="card-number">05</span>
+
+                        <h3>Unit Converter</h3>
+
+                        <p>
+                            Convert useful units used in fitness,
+                            exercise and everyday measurements.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="open-calculator"
+                            data-calculator="converter"
+                        >
+                            Open Converter
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================
+                     CARD 6
+                ====================== -->
+
+                <article class="calculator-card">
+
+                    <div class="calculator-image">
+
+                        <img
+                            src="progress.WebP"
+                            alt="BMI and BMR calculator"
+                        >
+
+                        <div class="card-icon">
+                            📊
+                        </div>
+
+                    </div>
+
+                    <div class="calculator-card-content">
+
+                        <span class="card-number">06</span>
+
+                        <h3>BMI &amp; BMR</h3>
+
+                        <p>
+                            Explore BMI and BMR calculations and
+                            understand what the numbers represent.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="open-calculator"
+                            data-calculator="bmi-bmr"
+                        >
+                            Open Calculator
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CALCULATOR WORKSPACE
+        ========================== -->
+
+        <section
+            class="calculator-workspace"
+            id="calculatorWorkspace"
+        >
+
+            <div class="workspace-header">
+
+                <div>
+
+                    <span class="workspace-label">
+                        CALCULATOR
+                    </span>
+
+                    <h2 id="workspaceTitle">
+                        Choose a calculator above
+                    </h2>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="closeCalculator"
+                    class="close-calculator"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- =====================
+                 HYDRATION
+            ====================== -->
+
+            <div
+                class="calculator-panel"
+                id="hydrationPanel"
+            >
+
+                <h3>Hydration Guide</h3>
+
+                <p>
+                    Use this section to learn about hydration and
+                    healthy fluid habits.
+                </p>
+
+                <div class="info-box">
+
+                    <strong>Stay hydrated</strong>
+
+                    <p>
+                        Water needs can vary depending on activity,
+                        weather and other factors. Drink regularly
+                        throughout the day and pay attention to thirst.
+                    </p>
+
+                </div>
+
+                <div class="hydration-options">
+
+                    <button type="button">
+                        Low Activity
+                    </button>
+
+                    <button type="button">
+                        Moderate Activity
+                    </button>
+
+                    <button type="button">
+                        High Activity
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================
+                 HEART RATE
+            ====================== -->
+
+            <div
+                class="calculator-panel"
+                id="heartRatePanel"
+            >
+
+                <h3>Heart Rate Zones</h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="heartAge">
+                            Age
+                        </label>
+
+                        <input
+                            type="number"
+                            id="heartAge"
+                            min="1"
+                            placeholder="Enter age"
+                        >
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="calculate-button"
+                    id="calculateHeartRate"
+                >
+                    Calculate
+                </button>
+
+                <div
+                    class="calculation-result"
+                    id="heartRateResult"
+                ></div>
+
+            </div>
+
+
+            <!-- =====================
+                 RUNNING PACE
+            ====================== -->
+
+            <div
+                class="calculator-panel"
+                id="pacePanel"
+            >
+
+                <h3>Running Pace Calculator</h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="paceDistance">
+                            Distance
+                        </label>
+
+                        <input
+                            type="number"
+                            id="paceDistance"
+                            min="0"
+                            step="0.01"
+                            placeholder="e.g. 5"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="paceUnit">
+                            Unit
+                        </label>
+
+                        <select id="paceUnit">
+
+                            <option value="km">
+                                Kilometres
+                            </option>
+
+                            <option value="mile">
+                                Miles
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="paceMinutes">
+                            Time — minutes
+                        </label>
+
+                        <input
+                            type="number"
+                            id="paceMinutes"
+                            min="0"
+                            placeholder="e.g. 30"
+                        >
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="calculate-button"
+                    id="calculatePace"
+                >
+                    Calculate Pace
+                </button>
+
+                <div
+                    class="calculation-result"
+                    id="paceResult"
+                ></div>
+
+            </div>
+
+
+            <!-- =====================
+                 WORKOUT TIMER
+            ====================== -->
+
+            <div
+                class="calculator-panel"
+                id="timerPanel"
+            >
+
+                <h3>Workout Timer</h3>
+
+                <div class="timer-display">
+                    <span id="timerMinutes">00</span>
+                    :
+                    <span id="timerSeconds">30</span>
+                </div>
+
+                <div class="timer-status" id="timerStatus">
+                    Ready
+                </div>
+
+                <div class="timer-controls">
+
+                    <div class="form-group">
+
+                        <label for="workTime">
+                            Work — seconds
+                        </label>
+
+                        <input
+                            type="number"
+                            id="workTime"
+                            min="1"
+                            value="30"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="restTime">
+                            Rest — seconds
+                        </label>
+
+                        <input
+                            type="number"
+                            id="restTime"
+                            min="0"
+                            value="15"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="roundCount">
+                            Rounds
+                        </label>
+
+                        <input
+                            type="number"
+                            id="roundCount"
+                            min="1"
+                            value="5"
+                        >
+
+                    </div>
+
+                </div>
+
+                <div class="timer-buttons">
+
+                    <button
+                        type="button"
+                        id="startTimer"
+                        class="calculate-button"
+                    >
+                        Start
+                    </button>
+
+                    <button
+                        type="button"
+                        id="pauseTimer"
+                        class="secondary-button"
+                    >
+                        Pause
+                    </button>
+
+                    <button
+                        type="button"
+                        id="resetTimer"
+                        class="secondary-button"
+                    >
+                        Reset
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================
+                 UNIT CONVERTER
+            ====================== -->
+
+            <div
+                class="calculator-panel"
+                id="converterPanel"
+            >
+
+                <h3>Unit Converter</h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="converterValue">
+                            Value
+                        </label>
+
+                        <input
+                            type="number"
+                            id="converterValue"
+                            step="any"
+                            placeholder="Enter value"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="conversionType">
+                            Conversion
+                        </label>
+
+                        <select id="conversionType">
+
+                            <option value="km-miles">
+                                Kilometres → Miles
+                            </option>
+
+                            <option value="miles-km">
+                                Miles → Kilometres
+                            </option>
+
+                            <option value="kg-lb">
+                                Kilograms → Pounds
+                            </option>
+
+                            <option value="lb-kg">
+                                Pounds → Kilograms
+                            </option>
+
+                            <option value="m-cm">
+                                Metres → Centimetres
+                            </option>
+
+                            <option value="cm-m">
+                                Centimetres → Metres
+                            </option>
+
+                            <option value="l-ml">
+                                Litres → Millilitres
+                            </option>
+
+                            <option value="ml-l">
+                                Millilitres → Litres
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="calculate-button"
+                    id="convertUnits"
+                >
+                    Convert
+                </button>
+
+                <div
+                    class="calculation-result"
+                    id="converterResult"
+                ></div>
+
+            </div>
+
+
+            <!-- =====================
+                 BMI & BMR
+            ====================== -->
+
+            <div
+                class="calculator-panel"
+                id="bmiBmrPanel"
+            >
+
+                <h3>BMI &amp; BMR Information</h3>
+
+                <p class="calculator-note">
+                    These calculations are educational estimates.
+                    They should not be used as personal weight-loss
+                    or dieting targets.
+                </p>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="bmiWeight">
+                            Mass — kg
+                        </label>
+
+                        <input
+                            type="number"
+                            id="bmiWeight"
+                            min="1"
+                            step="0.1"
+                            placeholder="Enter mass"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="bmiHeight">
+                            Height — cm
+                        </label>
+
+                        <input
+                            type="number"
+                            id="bmiHeight"
+                            min="1"
+                            step="0.1"
+                            placeholder="Enter height"
+                        >
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="calculate-button"
+                    id="calculateBmi"
+                >
+                    Calculate BMI
+                </button>
+
+                <div
+                    class="calculation-result"
+                    id="bmiResult"
+                ></div>
+
+
+                <div class="bmr-information">
+
+                    <h4>What is BMR?</h4>
+
+                    <p>
+                        Basal metabolic rate describes the energy
+                        the body uses to maintain basic functions
+                        while at rest. It is an estimate rather
+                        than an exact measurement.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             LEARN MORE
+        ========================== -->
+
+        <section class="calculator-learning">
+
+            <div class="learning-heading">
+
+                <span>02</span>
+
+                <div>
+
+                    <h2>Understand the Numbers</h2>
+
+                    <p>
+                        Calculators are useful, but understanding
+                        what the numbers mean is even more important.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="learning-grid">
+
+                <article class="learning-card">
+
+                    <div class="learning-icon">
+                        ⚡
+                    </div>
+
+                    <h3>Stay Active</h3>
+
+                    <p>
+                        Use calculations as tools for understanding
+                        your activity rather than as strict targets.
+                    </p>
+
+                </article>
+
+
+                <article class="learning-card">
+
+                    <div class="learning-icon">
+                        💡
+                    </div>
+
+                    <h3>Understand Your Results</h3>
+
+                    <p>
+                        Numbers provide useful information, but
+                        context matters when interpreting them.
+                    </p>
+
+                </article>
+
+
+                <article class="learning-card">
+
+                    <div class="learning-icon">
+                        🌟
+                    </div>
+
+                    <h3>Build Healthy Habits</h3>
+
+                    <p>
+                        Consistent sleep, movement, hydration and
+                        balanced nutrition all contribute to health.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <img
+                    src="logo.WebP"
+                    alt="VitalisRealm Logo"
+                >
+
+                <div>
+
+                    <strong>VITALISREALM</strong>
+
+                    <p>
+                        Live Strong. Live Better.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <p class="copyright">
+                © 2026 VitalisRealm. All rights reserved.
+            </p>
+
+
+            <p class="footer-message">
+                Knowledge today, stronger tomorrow.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="calculator.js"></script>
+
+</body>
+</html>

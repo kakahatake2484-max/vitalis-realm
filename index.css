@@ -1,0 +1,642 @@
+/*================================================*/
+/* HOME PAGE                                      */
+/* HERO SECTION                                   */
+/*================================================*/
+
+.home-body {
+
+    position: relative;
+
+    min-height: 100vh;
+
+    background-image: url("fitlifeherobg.WebP");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    overflow-x: hidden;
+
+    overflow-y: auto;
+
+    color: white;
+
+    font-family: Times New Roman;
+
+} 
+
+
+
+/*================================================*/
+/* DARK OVERLAY                                   */
+/*================================================*/
+
+.home-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.15);
+
+    z-index: 0;
+
+}
+
+
+/*================================================*/
+/* TOP BRAND                                      */
+/*================================================*/
+
+.hero-top {
+
+    position: relative;
+
+    z-index: 2;
+
+    padding: 30px 60px 10px;
+
+    line-height: 1.7;
+
+}
+
+
+/*================================================*/
+/* VITALISREALM TITLE                              */
+/*================================================*/
+
+.site-name {
+
+    margin: 0;
+
+    color: yellow;
+
+    font-size: 3.0rem;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    transform: translateY(2px);
+}
+
+
+/*================================================*/
+/* TAGLINE                                        */
+/*================================================*/
+
+.site-tagline {
+
+    margin-top: 5px;
+
+    color: white;
+
+    font-size: 1.15rem;
+
+    font-weight: 500;
+    
+    transform: translateY(2px);
+
+}
+
+
+/*================================================*/
+/* NAVIGATION                                     */
+/*================================================*/
+
+.home-nav {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    padding: 18px 60px;
+
+}
+
+
+.home-nav a {
+
+    color: rgb(226, 210, 210);
+
+    padding: 8px 13px;
+
+    font-weight: 600;
+
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.home-nav a:hover {
+
+    color: yellow;
+
+    cursor: pointer;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    transform: translateY(-3px);
+
+}
+
+/*================================================*/
+/* TEXT INFORMATION                               */
+/*================================================*/
+
+/* SLIDE ONE INFORMATION                            */
+.slide-one h2 {
+
+    transform: translateY(7px);
+    font-size: 35px;
+
+}
+
+.slide-one p {
+    
+    transform: translateY(10px);
+    font-size: 20px;
+    line-height: 1.4;
+
+}
+
+/* SLIDE TWO INFORMATION                            */
+
+.slide-two h2 {
+
+    transform: translateY(7px);
+    font-size: 35px;
+
+}
+
+.slide-two ul {  
+    transform: translateY(10px);
+    font-size: 20px;
+    line-height: 1.4;
+    margin-left: 25px;
+
+}
+
+/* SLIDE THREE INFORMATION                            */
+
+.slide-three h2 {
+    transform: translateY(7px);
+    font-size: 35px;
+
+}
+
+.slide-three h3 {
+    
+    transform: translateY(7px);
+    font-size: 28px;
+
+
+
+}.slide-three blockquote {
+
+    transform: translateY(7px);
+    font-size: 19px;
+    color: gold;
+
+}
+
+.slide-three p {
+    
+    transform: translateY(7px);
+    font-size: 20px;
+    line-height: 1.4;
+
+}
+/*================================================*/
+/* HOME CONTENT SLIDER                            */
+/*================================================*/
+
+.hero-slider {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 50%;
+
+    min-height: 420px;
+
+    margin-left: 3%;
+
+    overflow: hidden;
+
+}
+
+
+/*================================================*/
+/* EACH SLIDING PANEL                             */
+/*================================================*/
+
+.hero-slide {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    min-height: 100%;
+
+    padding: 25px 40px 25px 20px;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform: translateX(100%);
+
+    animation: panelSlide 15s infinite;
+
+}
+
+
+
+/*================================================*/
+/* FIRST PANEL                                    */
+/*================================================*/
+
+.slide-one {
+
+    animation-delay: 0s;
+
+}
+
+
+/*================================================*/
+/* SECOND PANEL                                   */
+/*================================================*/
+
+.slide-two {
+
+    animation-delay: 5s;
+
+}
+
+
+/*================================================*/
+/* THIRD PANEL                                    */
+/*================================================*/
+
+.slide-three {
+
+    animation-delay: 10s;
+
+}
+
+
+/*================================================*/
+/* SLIDING ANIMATION                              */
+/*================================================*/
+
+@keyframes panelSlide {
+
+    /* Panel starts outside on the right */
+
+    0% {
+
+        opacity: 0;
+
+        visibility: hidden;
+
+        transform: translateX(100%);
+
+    }
+
+
+    /* Panel smoothly enters */
+
+    4% {
+
+        opacity: 1;
+
+        visibility: visible;
+
+        transform: translateX(0);
+
+    }
+
+
+    /* Panel stays in position */
+
+    28% {
+
+        opacity: 1;
+
+        visibility: visible;
+
+        transform: translateX(0);
+
+    }
+
+
+    /* Panel slides away to the left */
+
+    33.333% {
+
+        opacity: 0;
+
+        visibility: hidden;
+
+        transform: translateX(-100%);
+
+    }
+
+
+    /* Stay hidden until its next turn */
+
+    100% {
+
+        opacity: 0;
+
+        visibility: hidden;
+
+        transform: translateX(-100%);
+
+    }
+
+}
+
+
+/*================================================*/
+/* MOBILE                                         */
+/*================================================*/
+
+@media (max-width: 800px) {
+
+    .hero-top {
+
+        padding: 25px 25px 10px;
+
+    }
+
+
+    .site-name {
+
+        font-size: 2.2rem;
+
+    }
+
+
+    .site-tagline {
+
+        font-size: 1rem;
+
+    }
+
+
+    .home-nav {
+
+        padding: 15px 25px;
+
+        gap: 5px;
+
+    }
+
+
+    .home-nav a {
+
+        font-size: 0.85rem;
+
+        padding: 7px 9px;
+
+    }
+
+
+    .hero-slider {
+
+        width: 90%;
+
+        margin-left: 5%;
+
+        min-height: 520px;
+
+    }
+
+
+    .hero-slide {
+
+        padding-right: 10px;
+
+    }
+
+
+    .hero-slide h2 {
+
+        font-size: 1.9rem;
+
+    }
+
+
+    .hero-slide p,
+
+    .hero-slide li {
+
+        font-size: 0.95rem;
+
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .site-name {
+
+        font-size: 1.9rem;
+
+    }
+
+
+    .site-tagline {
+
+        font-size: 0.9rem;
+
+    }
+
+
+    .hero-slider {
+
+        min-height: 570px;
+
+    }
+
+
+    .hero-slide h2 {
+
+        font-size: 1.6rem;
+
+    }
+
+
+    .hero-slide p,
+
+    .hero-slide li {
+
+        font-size: 0.9rem;
+
+        line-height: 1.6;
+
+    }
+
+
+    .home-nav {
+
+        padding-left: 20px;
+
+        padding-right: 20px;
+
+    }
+
+}
+
+
+
+/*================================================*/
+/* HOME PAGE - SPLIT SCREEN / RESPONSIVE FIX     */
+/*================================================*/
+
+/*
+   The Home background is 1536 × 1024 and the two people
+   are positioned on the right side of the image.
+
+   At medium widths, keep the image anchored to the right
+   so both people remain visible instead of letting the
+   centered crop hide the woman.
+*/
+
+@media (max-width: 1100px) {
+
+    .home-body {
+        overflow-x: hidden;
+
+        overflow-y: auto;
+
+        background-position: right center;
+    }
+
+    .hero-top {
+        padding: 28px 40px 10px;
+    }
+
+    .home-nav {
+        padding: 16px 40px;
+    }
+
+    .hero-slider {
+        width: 58%;
+
+        margin-left: 3%;
+
+        min-height: 430px;
+    }
+
+    .hero-slide {
+        padding: 25px 28px 25px 18px;
+    }
+
+}
+
+
+/*
+   Split-screen / tablet widths.
+*/
+
+@media (max-width: 800px) {
+
+    .home-body {
+        min-height: 100vh;
+
+        overflow-x: hidden;
+
+        overflow-y: auto;
+
+        background-position: right center;
+    }
+
+    .hero-top {
+        padding: 25px 25px 10px;
+    }
+
+    .home-nav {
+        padding: 15px 25px;
+    }
+
+    .hero-slider {
+        width: 68%;
+
+        margin-left: 4%;
+
+        min-height: 500px;
+    }
+
+    .hero-slide {
+        padding: 25px 20px;
+    }
+
+    .hero-slide h2 {
+        font-size: 1.9rem;
+    }
+
+    .hero-slide p,
+    .hero-slide li {
+        font-size: 0.95rem;
+
+        line-height: 1.55;
+    }
+
+}
+
+
+/*
+   Very narrow screens.
+   Keep the background anchored right and let the page
+   scroll naturally instead of clipping the footer.
+*/
+
+@media (max-width: 500px) {
+    
+    .home-body {
+    /* 1. Link your new PowerPoint image file here */
+    background-image: url("fitlifeherophone.WebP"); 
+    
+    /* 2. Scale the image to completely fill the phone screen area */
+    background-size: cover; 
+    
+    /* 3. Keep the layout perfectly centered */
+    background-position: center center; 
+    background-repeat: no-repeat;
+    
+    /* 4. Match the changing screen heights on mobile browsers exactly */
+    min-height: 100dvh; 
+    margin: 0;
+    }
+
+
+    .hero-slider {
+        width: 86%;
+
+        margin-left: 7%;
+
+        min-height: 570px;
+    }
+
+}

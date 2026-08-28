@@ -1,0 +1,542 @@
+/*================================================*/
+/* POSTURE & ERGONOMICS PAGE                     */
+/*================================================*/
+
+
+/*================================================*/
+/* GENERAL PAGE                                   */
+/*================================================*/
+
+body:has(#introduction) {
+    margin: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+/*================================================*/
+/* HEADER                                         */
+/*================================================*/
+
+body:has(#introduction) header {
+    background-color: black;
+    padding: 25px 5%;
+    border-bottom: 2px solid darkgreen;
+}
+
+body:has(#introduction) header h1 {
+    margin: 0;
+    color: yellow;
+    text-align: center;
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+}
+
+body:has(#introduction) header p {
+    color: white;
+    margin: 10px 0 20px;
+    text-align: center;
+}
+
+
+/*================================================*/
+/* HORIZONTAL LINES                              */
+/*================================================*/
+
+body:has(#introduction) > hr {
+    margin: 0;
+    border: none;
+    border-top: 1px solid darkgreen;
+}
+
+
+/*================================================*/
+/* MAIN NAVIGATION                               */
+/*================================================*/
+
+body:has(#introduction) > nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 18px 5%;
+    background-color: black;
+}
+
+body:has(#introduction) > nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 12px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+body:has(#introduction) > nav a:hover {
+    color: black;
+    background-color: yellow;
+    transform: translateY(-2px);
+}
+
+
+/*================================================*/
+/* POSTURE & ERGONOMICS HERO                     */
+/*================================================*/
+
+body:has(#introduction) #introduction {
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    box-sizing: border-box;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.88)
+        ),
+        url("posture.WebP");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body:has(#introduction) #introduction h2 {
+    color: yellow;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+body:has(#introduction) #introduction article {
+    max-width: 850px;
+}
+
+body:has(#introduction) #introduction article p {
+    color: white;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+
+/*================================================*/
+/* TABLE OF CONTENTS                             */
+/*================================================*/
+
+body:has(#introduction) #table-of-contents {
+    width: min(1100px, 90%);
+    margin: 45px auto 55px;
+    padding: 35px;
+    background-color: rgba(0, 0, 0, 0.82);
+    border: 1px solid darkgreen;
+    border-radius: 14px;
+}
+
+body:has(#introduction) #table-of-contents h2 {
+    color: yellow;
+    text-align: center;
+}
+
+body:has(#introduction) #table-of-contents ol {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(6, auto);
+    grid-auto-flow: column;
+    gap: 10px;
+    padding: 0;
+    margin: 25px 0 0;
+    list-style: none;
+}
+
+body:has(#introduction) #table-of-contents li {
+    margin: 0;
+}
+
+body:has(#introduction) #table-of-contents a {
+    display: block;
+    padding: 13px 16px;
+    color: white;
+    text-decoration: none;
+    background-color: rgba(25, 25, 25, 0.9);
+    border: 1px solid gray;
+    border-radius: 7px;
+    transition: 0.3s ease;
+}
+
+body:has(#introduction) #table-of-contents a:hover {
+    color: black;
+    background-color: yellow;
+    border-color: yellow;
+    transform: translateX(5px);
+}
+
+
+/*================================================*/
+/* MAIN CONTENT SECTIONS                         */
+/*================================================*/
+
+body:has(#introduction) main > section:not(#introduction):not(#table-of-contents) {
+    width: min(1100px, 90%);
+    margin: 0 auto 55px;
+    padding: 35px;
+    box-sizing: border-box;
+    background-color: rgba(0, 0, 0, 0.80);
+    border-left: 4px solid darkgreen;
+    border-radius: 12px;
+    scroll-margin-top: 30px;
+}
+
+
+/*================================================*/
+/* HEADINGS                                     */
+/*================================================*/
+
+body:has(#introduction) main > section h2 {
+    color: yellow;
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+body:has(#introduction) main > section h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    margin-top: 10px;
+    background-color: darkgreen;
+}
+
+body:has(#introduction) main > section h3 {
+    color: gold;
+    margin-top: 25px;
+}
+
+body:has(#introduction) main > section h4 {
+    color: lightgreen;
+}
+
+
+/*================================================*/
+/* TEXT                                         */
+/*================================================*/
+
+body:has(#introduction) main > section p {
+    color: white;
+    line-height: 1.8;
+}
+
+body:has(#introduction) main article {
+    margin: 20px 0;
+}
+
+body:has(#introduction) main article p {
+    color: white;
+    line-height: 1.8;
+}
+
+
+/*================================================*/
+/* LISTS                                        */
+/*================================================*/
+
+body:has(#introduction) main > section ul,
+body:has(#introduction) main > section ol {
+    padding-left: 25px;
+}
+
+body:has(#introduction) main > section li {
+    margin-bottom: 10px;
+    color: white;
+    line-height: 1.7;
+}
+
+body:has(#introduction) main > section li::marker {
+    color: yellow;
+}
+
+
+/*================================================*/
+/* TABLES                                       */
+/*================================================*/
+
+body:has(#introduction) main table {
+    width: 100%;
+    margin: 25px 0;
+    border-collapse: collapse;
+    border-spacing: 0;
+    background-color: rgba(10, 10, 10, 0.95);
+}
+
+body:has(#introduction) main caption {
+    padding: 12px 0;
+    margin-bottom: 10px;
+    color: yellow;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: left;
+}
+
+body:has(#introduction) main th,
+body:has(#introduction) main td {
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.55;
+    border: 0;
+}
+
+body:has(#introduction) main th {
+    padding: 14px 16px;
+    color: black;
+    background-color: yellow;
+    font-weight: bold;
+    border-bottom: 2px solid darkgreen;
+}
+
+body:has(#introduction) main td {
+    padding: 15px 16px;
+    color: white;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.45);
+}
+
+body:has(#introduction) main tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+body:has(#introduction) main tbody tr:nth-child(even) td {
+    background-color: rgba(35, 35, 35, 0.8);
+}
+
+body:has(#introduction) main tbody tr:hover td {
+    background-color: rgba(0, 70, 0, 0.4);
+    transition: background-color 0.3s ease;
+}
+
+
+/*================================================*/
+/* BLOCKQUOTES                                  */
+/*================================================*/
+
+body:has(#introduction) main blockquote {
+    margin: 25px 0;
+    padding: 18px 22px;
+    color: white;
+    background-color: darkslategray;
+    border-left: 4px solid yellow;
+    border-radius: 5px;
+    font-style: italic;
+}
+
+
+/*================================================*/
+/* SECTION ACCENTS                              */
+/*================================================*/
+
+body:has(#introduction) #what-is-posture { border-top: 3px solid yellow; }
+body:has(#introduction) #what-is-ergonomics { border-top: 3px solid darkgreen; }
+body:has(#introduction) #types-of-posture { border-top: 3px solid yellow; }
+body:has(#introduction) #did-you-know,
+body:has(#introduction) #posture-facts { background-color: darkslategray; }
+body:has(#introduction) #benefits { border-top: 3px solid lightgreen; }
+body:has(#introduction) #poor-posture { border-top: 3px solid gold; }
+body:has(#introduction) #standing-posture,
+body:has(#introduction) #sitting-posture { border-top: 3px solid darkgreen; }
+body:has(#introduction) #text-neck { border-top: 3px solid gold; }
+body:has(#introduction) #computer-ergonomics { border-top: 3px solid lightgreen; }
+body:has(#introduction) #backpack-safety { border-top: 3px solid yellow; }
+body:has(#introduction) #lifting { border-top: 3px solid darkgreen; }
+body:has(#introduction) #sleeping-posture { border-top: 3px solid darkgreen; }
+body:has(#introduction) #stretching { border-top: 3px solid lightgreen; }
+body:has(#introduction) #workspace-checklist { border-top: 3px solid yellow; }
+body:has(#introduction) #myths { border-top: 3px solid gold; }
+body:has(#introduction) #daily-checklist { border-top: 3px solid lightgreen; }
+
+
+/*================================================*/
+/* DAILY CHECKLIST                              */
+/*================================================*/
+
+body:has(#introduction) #daily-checklist form { margin-top: 25px; }
+
+body:has(#introduction) #daily-checklist label {
+    display: block;
+    padding: 13px 15px;
+    margin-bottom: 10px;
+    color: white;
+    background-color: darkslategray;
+    border: 1px solid darkgreen;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+body:has(#introduction) #daily-checklist label:hover {
+    background-color: darkgreen;
+    border-color: yellow;
+    transform: translateX(4px);
+}
+
+body:has(#introduction) #daily-checklist input {
+    margin-right: 10px;
+    accent-color: green;
+}
+
+
+/*================================================*/
+/* VIDEOS                                       */
+/*================================================*/
+
+body:has(#introduction) #videos { border-top: 3px solid yellow; }
+
+body:has(#introduction) #videos .video-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+body:has(#introduction) #videos .video-container h3,
+body:has(#introduction) #videos .video-container p {
+    grid-column: span 1;
+}
+
+body:has(#introduction) #videos video {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border: 2px solid darkgreen;
+    border-radius: 8px;
+    background-color: black;
+}
+
+
+/*================================================*/
+/* CONTINUE LEARNING                              */
+/*================================================*/
+
+body:has(#continue-learning) #continue-learning {
+    text-align: center;
+
+    border-left-color: darkgreen;
+}
+
+
+body:has(#continue-learning) #continue-learning a {
+    color: yellow;
+
+    font-weight: bold;
+
+    transition: color 0.3s ease;
+}
+
+
+body:has(#continue-learning) #continue-learning a:hover {
+    color: white;
+}
+
+
+
+/*================================================*/
+/* FOOTER                                       */
+/*================================================*/
+
+body:has(#introduction) + hr {
+    border: none;
+    border-top: 1px solid darkgreen;
+}
+
+body:has(#introduction) footer {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: black;
+    border-top: 2px solid darkgreen;
+}
+
+body:has(#introduction) footer p {
+    max-width: 850px;
+    margin: 10px auto;
+    color: white;
+}
+
+body:has(#introduction) footer a {
+    color: yellow;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+body:has(#introduction) footer a:hover { color: gold; }
+
+
+/*================================================*/
+/* TEXT SELECTION                               */
+/*================================================*/
+
+body:has(#introduction) ::selection {
+    color: black;
+    background-color: yellow;
+}
+
+
+/*================================================*/
+/* SECTION ANIMATION                             */
+/*================================================*/
+
+@keyframes postureSectionAppear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/*================================================*/
+/* MOBILE                                       */
+/*================================================*/
+
+@media (max-width: 900px) {
+    body:has(#introduction) #table-of-contents ol {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: repeat(9, auto);
+        grid-auto-flow: column;
+    }
+}
+
+@media (max-width: 650px) {
+    body:has(#introduction) header h1 { font-size: 2.2rem; }
+    body:has(#introduction) header nav a {
+        padding: 8px;
+        font-size: 0.8rem;
+    }
+    body:has(#introduction) #introduction {
+        min-height: 430px;
+        padding: 40px 20px;
+        background-attachment: scroll;
+    }
+    body:has(#introduction) #introduction h2 { font-size: 2.1rem; }
+    body:has(#introduction) #table-of-contents {
+        width: 92%;
+        padding: 25px 20px;
+    }
+    body:has(#introduction) #table-of-contents ol {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        grid-auto-flow: row;
+    }
+    body:has(#introduction) main > section:not(#introduction):not(#table-of-contents) {
+        width: 92%;
+        padding: 25px 20px;
+    }
+    body:has(#introduction) main > section h2 { font-size: 1.7rem; }
+    body:has(#introduction) main > section table {
+        display: block;
+        overflow-x: auto;
+        white-space: normal;
+    }
+    body:has(#introduction) main th,
+    body:has(#introduction) main td { min-width: 160px; }
+    body:has(#introduction) #videos .video-container { display: block; }
+    body:has(#introduction) #videos .video-container h3 { margin-top: 30px; }
+    body:has(#introduction) #videos video { width: 100%; }
+}

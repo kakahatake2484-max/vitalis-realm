@@ -1,0 +1,612 @@
+/*================================================*/
+/* WORKOUT PAGE                                   */
+/*================================================*/
+
+/*------------------------------*/
+/* GENERAL                      */
+/*------------------------------*/
+
+body:has(#workout-levels) {
+    margin: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+/*------------------------------*/
+/* HEADER                       */
+/*------------------------------*/
+
+body:has(#workout-levels) header {
+    background-color: black;
+    padding: 25px 5%;
+    text-align: center;
+    border-bottom: 2px solid darkgreen;
+}
+
+body:has(#workout-levels) header h1 {
+    margin: 0;
+    color: yellow;
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+}
+
+body:has(#workout-levels) header p {
+    color: white;
+    margin: 10px 0 20px;
+}
+
+
+/*------------------------------*/
+/* TOP NAVIGATION               */
+/*------------------------------*/
+
+body:has(#workout-levels) header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+body:has(#workout-levels) header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 12px;
+    border-radius: 5px;
+
+    transition: 0.3s ease;
+}
+
+body:has(#workout-levels) header nav a:hover {
+    color: black;
+    background-color: yellow;
+    transform: translateY(-2px);
+}
+
+
+/*------------------------------*/
+/* HERO                         */
+/*------------------------------*/
+
+body:has(#workout-levels) #hero {
+    min-height: 520px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.60),
+            rgba(0, 0, 0, 0.85)
+        ),
+        url("workout.WebP");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body:has(#workout-levels) #hero h2 {
+    color: yellow;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+body:has(#workout-levels) #hero article {
+    max-width: 850px;
+}
+
+body:has(#workout-levels) #hero p {
+    color: white;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+
+/*------------------------------*/
+/* HEALTH TIP                   */
+/*------------------------------*/
+
+body:has(#workout-levels) #health-tip {
+    width: min(950px, 90%);
+    margin: 45px auto;
+    padding: 30px;
+
+    text-align: center;
+
+    background-color: rgba(0, 60, 0, 0.35);
+
+    border: 1px solid darkgreen;
+    border-radius: 12px;
+}
+
+body:has(#workout-levels) #health-tip h2 {
+    color: yellow;
+}
+
+body:has(#workout-levels) #health-tip blockquote {
+    color: gold;
+    font-size: 1.2rem;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+
+/*------------------------------*/
+/* TABLE OF CONTENTS            */
+/*------------------------------*/
+
+body:has(#workout-levels) #table-of-contents {
+    width: min(1100px, 90%);
+    margin: 0 auto 55px;
+    padding: 35px;
+
+    background-color: rgba(0, 0, 0, 0.82);
+
+    border: 1px solid darkgreen;
+    border-radius: 14px;
+}
+
+body:has(#workout-levels) #table-of-contents h2 {
+    color: yellow;
+    text-align: center;
+}
+
+body:has(#workout-levels) #table-of-contents ol {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    grid-template-rows: repeat(7, auto);
+
+    grid-auto-flow: column;
+
+    gap: 10px;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+body:has(#workout-levels) #table-of-contents li {
+    margin: 0;
+}
+
+body:has(#workout-levels) #table-of-contents a {
+    display: block;
+
+    padding: 13px 16px;
+
+    color: white;
+    text-decoration: none;
+
+    background-color: rgba(25, 25, 25, 0.9);
+
+    border: 1px solid gray;
+    border-radius: 7px;
+
+    transition: 0.3s ease;
+}
+
+body:has(#workout-levels) #table-of-contents a:hover {
+    color: black;
+    background-color: yellow;
+    border-color: yellow;
+
+    transform: translateX(5px);
+}
+
+
+/*------------------------------*/
+/* ALL WORKOUT SECTIONS         */
+/*------------------------------*/
+
+body:has(#workout-levels) main > section:not(#hero):not(#table-of-contents) {
+    width: min(1100px, 90%);
+
+    margin: 0 auto 55px;
+    padding: 35px;
+
+    background-color: rgba(0, 0, 0, 0.80);
+
+    border-left: 4px solid darkgreen;
+    border-radius: 12px;
+
+    scroll-margin-top: 30px;
+}
+
+
+/*------------------------------*/
+/* HEADINGS                     */
+/*------------------------------*/
+
+body:has(#workout-levels) main > section h2 {
+    color: yellow;
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+body:has(#workout-levels) main > section h2::after {
+    content: "";
+
+    display: block;
+
+    width: 80px;
+    height: 3px;
+
+    margin-top: 10px;
+
+    background-color: darkgreen;
+}
+
+body:has(#workout-levels) main > section h3 {
+    color: gold;
+    margin-top: 25px;
+}
+
+body:has(#workout-levels) main > section h4 {
+    color: lightgreen;
+}
+
+
+/*------------------------------*/
+/* TEXT                         */
+/*------------------------------*/
+
+body:has(#workout-levels) main > section p {
+    color: white;
+    line-height: 1.8;
+}
+
+
+/*------------------------------*/
+/* LISTS                        */
+/*------------------------------*/
+
+body:has(#workout-levels) main > section ul,
+body:has(#workout-levels) main > section ol {
+    padding-left: 25px;
+}
+
+body:has(#workout-levels) main > section li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+body:has(#workout-levels) main > section li::marker {
+    color: yellow;
+}
+
+
+/*------------------------------*/
+/* TABLES                       */
+/*------------------------------*/
+
+body:has(#workout-levels) main > section table {
+    width: 100%;
+
+    margin: 25px 0;
+
+    border-collapse: collapse;
+
+    background-color: rgba(10, 10, 10, 0.95);
+}
+
+body:has(#workout-levels) main > section caption {
+    padding: 12px;
+
+    color: yellow;
+
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+body:has(#workout-levels) main > section th {
+    padding: 15px;
+
+    color: black;
+
+    background-color: yellow;
+
+    text-align: left;
+}
+
+body:has(#workout-levels) main > section td {
+    padding: 14px;
+
+    color: white;
+
+    border: 1px solid gray;
+
+    line-height: 1.6;
+}
+
+body:has(#workout-levels) main > section tr:nth-child(even) td {
+    background-color: rgba(35, 35, 35, 0.8);
+}
+
+body:has(#workout-levels) main > section tr:hover td {
+    background-color: rgba(0, 70, 0, 0.4);
+}
+
+
+/*------------------------------*/
+/* EXERCISE ARTICLES            */
+/*------------------------------*/
+
+body:has(#workout-levels) main > section article {
+    margin-bottom: 20px;
+}
+
+body:has(#workout-levels) main > section article h3 {
+    color: gold;
+}
+
+
+/*------------------------------*/
+/* WORKOUT LEVELS                */
+/*------------------------------*/
+
+body:has(#workout-levels) #workout-levels {
+    border-left-color: gold;
+}
+
+
+/*------------------------------*/
+/* STRENGTH TRAINING             */
+/*------------------------------*/
+
+body:has(#strength-training) #strength-training {
+    border-left-color: darkgreen;
+}
+
+
+/*------------------------------*/
+/* CARDIO                       */
+/*------------------------------*/
+
+body:has(#cardio-training) #cardio-training {
+    border-left-color: darkgreen;
+}
+
+
+/*------------------------------*/
+/* FLEXIBILITY                  */
+/*------------------------------*/
+
+body:has(#flexibility-training) #flexibility-training {
+    border-left-color: lightgreen;
+}
+
+
+/*------------------------------*/
+/* BALANCE                      */
+/*------------------------------*/
+
+body:has(#balance-training) #balance-training {
+    border-left-color: gold;
+}
+
+
+/*------------------------------*/
+/* SAFETY                       */
+/*------------------------------*/
+
+body:has(#workout-safety) #workout-safety {
+    border-left-color: gold;
+
+    background-color: rgba(50, 45, 0, 0.30);
+}
+
+
+/*------------------------------*/
+/* COMMON MISTAKES              */
+/*------------------------------*/
+
+body:has(#common-workout-mistakes) #common-workout-mistakes {
+    border-left-color: orange;
+}
+
+
+/*------------------------------*/
+/* RECOVERY                     */
+/*------------------------------*/
+
+body:has(#rest-and-recovery) #rest-and-recovery {
+    border-left-color: lightgreen;
+
+    background-color: rgba(0, 60, 0, 0.30);
+}
+
+
+/*------------------------------*/
+/* FAQ                          */
+/*------------------------------*/
+
+body:has(#workout-faq) #workout-faq article {
+    padding: 20px;
+    margin-bottom: 15px;
+
+    background-color: rgba(20, 20, 20, 0.90);
+
+    border: 1px solid gray;
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+body:has(#workout-faq) #workout-faq article:hover {
+    border-color: yellow;
+}
+
+body:has(#workout-faq) #workout-faq h3 {
+    color: yellow;
+}
+
+
+/*------------------------------*/
+/* DID YOU KNOW                 */
+/*------------------------------*/
+
+body:has(#did-you-know) #did-you-know {
+    border-left-color: lightgreen;
+    background-color: rgba(0, 60, 0, 0.35);
+}
+
+
+/*------------------------------*/
+/* TODAY'S CHALLENGE             */
+/*------------------------------*/
+
+body:has(#todays-challenge) #todays-challenge {
+    border-left-color: yellow;
+
+    background-color: rgba(60, 60, 0, 0.25);
+}
+
+
+/*------------------------------*/
+/* WORKOUT FACT                 */
+/*------------------------------*/
+
+body:has(#workout-fact) #workout-fact {
+    text-align: center;
+
+    border-left-color: gold;
+}
+
+body:has(#workout-fact) #workout-fact blockquote {
+    color: gold;
+
+    font-size: 1.2rem;
+    font-style: italic;
+
+    line-height: 1.7;
+}
+
+
+/*------------------------------*/
+/* CONTINUE LEARNING            */
+/*------------------------------*/
+
+body:has(#continue-learning) #continue-learning {
+    text-align: center;
+
+    border-left-color: darkgreen;
+}
+
+body:has(#continue-learning) #continue-learning a {
+    color: yellow;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+body:has(#continue-learning) #continue-learning a:hover {
+    color: white;
+}
+
+
+/*------------------------------*/
+/* FOOTER                       */
+/*------------------------------*/
+
+body:has(#continue-learning) footer {
+    padding: 40px 20px;
+
+    margin-top: 60px;
+
+    text-align: center;
+
+    background-color: black;
+
+    border-top: 2px solid darkgreen;
+}
+
+body:has(#continue-learning) footer p {
+    color: white;
+}
+
+
+/*------------------------------*/
+/* TEXT SELECTION               */
+/*------------------------------*/
+
+body:has(#workout-levels) ::selection {
+    color: black;
+    background-color: yellow;
+}
+
+
+/*------------------------------*/
+/* TABLET                       */
+/*------------------------------*/
+
+@media (max-width: 900px) {
+
+    body:has(#workout-levels) #table-of-contents ol {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/*------------------------------*/
+/* MOBILE                       */
+/*------------------------------*/
+
+@media (max-width: 650px) {
+
+    body:has(#workout-levels) header h1 {
+        font-size: 2.2rem;
+    }
+
+    body:has(#workout-levels) header nav a {
+        padding: 8px;
+        font-size: 0.8rem;
+    }
+
+    body:has(#workout-levels) #hero {
+        min-height: 430px;
+
+        padding: 40px 20px;
+
+        background-attachment: scroll;
+    }
+
+    body:has(#workout-levels) #hero h2 {
+        font-size: 2.1rem;
+    }
+
+    body:has(#workout-levels) #table-of-contents,
+    body:has(#workout-levels) main > section:not(#hero):not(#table-of-contents) {
+        width: 92%;
+        padding: 25px 20px;
+    }
+
+    body:has(#workout-levels) #table-of-contents ol {
+        grid-template-columns: 1fr;
+    }
+
+    body:has(#workout-levels) main > section table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    body:has(#workout-levels) main > section h2 {
+        font-size: 1.7rem;
+    }
+}

@@ -1,0 +1,1199 @@
+/*================================================*/
+/* ABOUT & CONTACT PAGE                           */
+/*================================================*/
+
+body:has(#about) {
+    margin: 0;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.6;
+
+    background-color: black;
+
+    /*
+       Put the new generated background image
+       in the same folder as style.css.
+    */
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("about.WebP");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+
+    scroll-behavior: smooth;
+}
+
+
+/*================================================*/
+/* HEADER                                         */
+/*================================================*/
+
+body:has(#about) header {
+    padding: 35px 5%;
+
+    text-align: center;
+
+    background-color: rgba(0, 0, 0, 0.78);
+}
+
+body:has(#about) header h1 {
+    margin: 0 0 12px;
+
+    color: yellow;
+
+    font-size: 2.8rem;
+
+    line-height: 1.2;
+}
+
+body:has(#about) header p {
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    color: white;
+
+    font-size: 1.05rem;
+}
+
+
+/*================================================*/
+/* HORIZONTAL LINES                               */
+/*================================================*/
+
+body:has(#about) > hr {
+    margin: 0;
+
+    border: none;
+
+    border-top: 1px solid yellow;
+}
+
+
+/*================================================*/
+/* TOP NAVIGATION                                 */
+/*================================================*/
+
+body:has(#about) > nav {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    padding: 18px 4%;
+
+    background-color: rgba(0, 0, 0, 0.82);
+}
+
+body:has(#about) > nav a {
+    padding: 9px 12px;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 5px;
+
+    transition:
+        color 0.3s ease,
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+body:has(#about) > nav a:hover {
+    color: black;
+
+    background-color: yellow;
+
+    transform: translateY(-2px);
+}
+
+
+/*================================================*/
+/* MAIN AREA                                      */
+/*================================================*/
+
+body:has(#about) main {
+    width: 100%;
+
+    padding: 35px 0 10px;
+}
+
+
+/*================================================*/
+/* INTRODUCTION / HERO                            */  
+/*================================================*/
+
+body:has(#about) #introduction {
+    min-height: 500px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-sizing: border-box;
+
+    padding: 70px 8%;
+
+    background-color: rgba(0, 0, 0, 0.82);
+
+    border-bottom: 2px solid yellow;
+
+    animation: aboutFadeIn 0.8s ease both;
+
+    text-align: center;
+
+}
+
+body:has(#about) #introduction h2 {
+    max-width: 750px;
+
+    margin: 0 0 20px;
+
+    color: yellow;
+
+    font-size: 3.2rem;
+
+    line-height: 1.1;
+
+    text-align: center;
+}
+
+body:has(#about) #introduction article {
+    max-width: 750px;
+    
+    text-align: center;
+}
+
+body:has(#about) #introduction article p {
+    color: white;
+
+    font-size: 1.08rem;
+
+    line-height: 1.8;
+
+}
+
+body:has(#about) #introduction > p:last-child {
+    margin-top: 25px;
+}
+
+body:has(#about) #introduction > p:last-child a {
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    color: black;
+
+    background-color: yellow;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+body:has(#about) #introduction > p:last-child a:hover {
+    background-color: gold;
+
+    transform: translateY(-3px);
+}
+
+
+/*================================================*/
+/* TABLE OF CONTENTS                              */
+/*================================================*/
+
+body:has(#about) #table-of-contents {
+    width: min(1100px, 90%);
+
+    margin: 45px auto;
+
+    padding: 35px;
+
+    box-sizing: border-box;
+
+    background-color: rgba(0, 0, 0, 0.82);
+
+    border: 1px solid yellow;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+body:has(#about) #table-of-contents h2 {
+    margin-top: 0;
+
+    color: yellow;
+
+    text-align: center;
+
+    font-size: 2rem;
+}
+
+body:has(#about) #table-of-contents ol {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+
+    padding: 0;
+
+    margin: 25px 0 0;
+
+    list-style: none;
+
+    counter-reset: contents;
+}
+
+body:has(#about) #table-of-contents li {
+    counter-increment: contents;
+}
+
+body:has(#about) #table-of-contents li a {
+    display: block;
+
+    padding: 13px 16px;
+
+    color: white;
+
+    background-color: rgba(20, 20, 20, 0.9);
+
+    border: 1px solid darkgray;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    transition:
+        color 0.3s ease,
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+body:has(#about) #table-of-contents li a::before {
+    content: counter(contents) ". ";
+
+    color: yellow;
+
+    font-weight: bold;
+}
+
+body:has(#about) #table-of-contents li a:hover {
+    color: black;
+
+    background-color: yellow;
+
+    border-color: yellow;
+
+    transform: translateX(5px);
+}
+
+body:has(#about) #table-of-contents li a:hover::before {
+    color: black;
+}
+
+
+/*================================================*/
+/* GENERAL CONTENT SECTIONS                       */
+/*================================================*/
+
+body:has(#about) main > section:not(#introduction):not(#table-of-contents) {
+    width: min(1100px, 90%);
+
+    margin: 0 auto 45px;
+
+    padding: 35px;
+
+    box-sizing: border-box;
+
+    background-color: rgba(0, 0, 0, 0.82);
+
+    border: 1px solid darkgray;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+    scroll-margin-top: 25px;
+
+    animation: aboutSectionAppear 0.7s ease both;
+}
+
+
+/*================================================*/
+/* SECTION HEADINGS                               */
+/*================================================*/
+
+body:has(#about) main > section h2 {
+    margin-top: 0;
+
+    color: yellow;
+
+    font-size: 2rem;
+
+    line-height: 1.2;
+}
+
+body:has(#about) main > section h2::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+
+    height: 3px;
+
+    margin-top: 10px;
+
+    background-color: yellow;
+}
+
+body:has(#about) main > section h3 {
+    margin-top: 25px;
+
+    color: gold;
+
+    font-size: 1.35rem;
+}
+
+
+/*================================================*/
+/* NORMAL TEXT                                    */
+/*================================================*/
+
+body:has(#about) main > section p {
+    color: white;
+
+    line-height: 1.8;
+}
+
+body:has(#about) main article p {
+    color: white;
+
+    line-height: 1.8;
+}
+
+
+/*================================================*/
+/* ABOUT / MISSION / VISION                       */
+/*================================================*/
+
+body:has(#about) #about,
+body:has(#about) #mission,
+body:has(#about) #vision {
+    border-top: 3px solid yellow;
+}
+
+
+/*================================================*/
+/* WHAT YOU'LL FIND HERE                          */
+/*================================================*/
+
+body:has(#about) #what-you-find {
+    border-top: 3px solid yellow;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+body:has(#about) #what-you-find h2,
+body:has(#about) #what-you-find > p {
+    grid-column: 1 / -1;
+}
+
+body:has(#about) #what-you-find article {
+    padding: 25px;
+
+    background-color: rgba(20, 20, 20, 0.88);
+
+    border: 1px solid darkgray;
+
+    border-radius: 10px;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+}
+
+body:has(#about) #what-you-find article:hover {
+    transform: translateY(-6px);
+
+    border-color: yellow;
+
+    background-color: rgba(30, 30, 30, 0.95);
+}
+
+body:has(#about) #what-you-find article h3 {
+    margin-top: 0;
+
+    color: yellow;
+}
+
+body:has(#about) #what-you-find article a {
+    display: inline-block;
+
+    margin-top: 8px;
+
+    color: yellow;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: color 0.3s ease;
+}
+
+body:has(#about) #what-you-find article a:hover {
+    color: white;
+}
+
+
+/*================================================*/
+/* WHY CREATED                                    */
+/*================================================*/
+
+body:has(#about) #why-created {
+    border-top: 3px solid gold;
+}
+
+
+/*================================================*/
+/* GOALS                                          */
+/*================================================*/
+
+body:has(#about) #goals {
+    border-top: 3px solid yellow;
+}
+
+body:has(#about) #goals ul {
+    padding-left: 25px;
+}
+
+body:has(#about) #goals li {
+    margin-bottom: 20px;
+
+    color: white;
+}
+
+body:has(#about) #goals strong {
+    color: yellow;
+
+    font-size: 1.08rem;
+}
+
+
+/*================================================*/
+/* BLOCKQUOTES                                    */
+/*================================================*/
+
+body:has(#about) blockquote {
+    margin: 25px 0;
+
+    padding: 18px 22px;
+
+    color: white;
+
+    background-color: rgba(35, 35, 35, 0.9);
+
+    border-left: 4px solid yellow;
+
+    border-radius: 6px;
+
+    font-style: italic;
+}
+
+
+/*================================================*/
+/* CONTACT SECTION                                */
+/*================================================*/
+
+body:has(#about) #contact {
+    border-top: 3px solid yellow;
+}
+
+body:has(#about) #contact > article {
+    margin-bottom: 30px;
+}
+
+
+/*================================================*/
+/* CONTACT FORM                                   */
+/*================================================*/
+
+body:has(#about) #contact-form {
+    max-width: 850px;
+
+    margin: 30px auto;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    background-color: rgba(15, 15, 15, 0.95);
+
+    border: 1px solid darkgray;
+
+    border-radius: 10px;
+}
+
+
+/*================================================*/
+/* FORM LABELS                                    */
+/*================================================*/
+
+body:has(#about) #contact-form label {
+    display: inline-block;
+
+    margin-bottom: 7px;
+
+    color: yellow;
+
+    font-weight: bold;
+}
+
+
+/*================================================*/
+/* FORM INPUTS                                    */
+/*================================================*/
+
+body:has(#about) #contact-form input,
+body:has(#about) #contact-form textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 13px 14px;
+
+    color: white;
+
+    background-color: rgba(30, 30, 30, 0.95);
+
+    border: 2px solid darkgray;
+
+    border-radius: 6px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 1rem;
+
+    /*
+       This gives the normal thin text-entry
+       caret when the user types.
+    */
+    cursor: text;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+
+/*================================================*/
+/* PLACEHOLDER                                    */
+/*================================================*/
+
+body:has(#about) #contact-form input::placeholder,
+body:has(#about) #contact-form textarea::placeholder {
+    color: lightgray;
+}
+
+
+/*================================================*/
+/* FOCUS EFFECT                                   */
+/*================================================*/
+
+body:has(#about) #contact-form input:focus,
+body:has(#about) #contact-form textarea:focus {
+    outline: none;
+
+    border-color: yellow;
+
+    background-color: rgba(40, 40, 40, 0.98);
+
+    box-shadow: 0 0 0 2px rgba(255, 255, 0, 0.15);
+}
+
+
+/*================================================*/
+/* TEXTAREA                                       */
+/*================================================*/
+
+body:has(#about) #contact-message {
+    min-height: 180px;
+
+    resize: vertical;
+}
+
+
+/*================================================*/
+/* FORM BUTTONS                                   */
+/*================================================*/
+
+body:has(#about) #contact-form button {
+    padding: 12px 20px;
+
+    margin-right: 10px;
+
+    margin-top: 5px;
+
+    color: black;
+
+    background-color: yellow;
+
+    border: 2px solid yellow;
+
+    border-radius: 6px;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+body:has(#about) #contact-form button:hover {
+    color: black;
+
+    background-color: gold;
+
+    transform: translateY(-3px);
+}
+
+body:has(#about) #contact-form button[type="reset"] {
+    color: white;
+
+    background-color: transparent;
+
+    border-color: darkgray;
+}
+
+body:has(#about) #contact-form button[type="reset"]:hover {
+    color: black;
+
+    background-color: yellow;
+
+    border-color: yellow;
+}
+
+
+/*================================================*/
+/* CONTACT RESULT                                 */
+/*================================================*/
+
+body:has(#about) #contact-result {
+    max-width: 850px;
+
+    margin: 20px auto;
+
+    padding: 15px 20px;
+
+    box-sizing: border-box;
+
+    color: white;
+
+    background-color: rgba(30, 30, 30, 0.85);
+
+    border-left: 4px solid yellow;
+
+    border-radius: 5px;
+}
+
+/*================================================*/
+/* CONTACT FORM JAVASCRIPT STATES                */
+/*================================================*/
+
+
+/*================================================*/
+/* DEFAULT RESULT                                 */
+/*================================================*/
+
+body:has(#about) #contact-result {
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+
+}
+
+
+/*================================================*/
+/* SUCCESS MESSAGE                                */
+/*================================================*/
+
+body:has(#about) #contact-result.success {
+
+    color: white;
+
+    background-color:
+        rgba(0, 80, 35, 0.30);
+
+    border-left:
+        5px solid lightgreen;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+
+    animation:
+        contactMessageAppear 0.35s ease;
+
+}
+
+
+body:has(#about) #contact-result.success strong {
+
+    color: lightgreen;
+
+}
+
+
+/*================================================*/
+/* ERROR MESSAGE                                  */
+/*================================================*/
+
+body:has(#about) #contact-result.error {
+
+    color: white;
+
+    background-color:
+        rgba(100, 20, 20, 0.30);
+
+    border-left:
+        5px solid #ff6b6b;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+
+    animation:
+        contactMessageAppear 0.35s ease;
+
+}
+
+
+body:has(#about) #contact-result.error strong {
+
+    color: #ff6b6b;
+
+}
+
+
+/*================================================*/
+/* INPUT ERROR                                    */
+/*================================================*/
+
+body:has(#about) #contact-form
+.input-error {
+
+    border-color:
+        #ff6b6b !important;
+
+    box-shadow:
+        0 0 0 2px
+        rgba(255, 107, 107, 0.15);
+
+}
+
+
+/*================================================*/
+/* INPUT ERROR FOCUS                             */
+/*================================================*/
+
+body:has(#about) #contact-form
+.input-error:focus {
+
+    border-color:
+        #ff6b6b !important;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(255, 107, 107, 0.18);
+
+}
+
+
+/*================================================*/
+/* MESSAGE ANIMATION                             */
+/*================================================*/
+
+@keyframes contactMessageAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/*================================================*/
+/* FAQ                                            */
+/*================================================*/
+
+body:has(#about) #faq {
+    border-top: 3px solid gold;
+}
+
+body:has(#about) #faq article {
+    margin: 20px 0;
+
+    padding: 20px;
+
+    background-color: rgba(25, 25, 25, 0.9);
+
+    border: 1px solid darkgray;
+
+    border-radius: 8px;
+
+    transition:
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+body:has(#about) #faq article:hover {
+    border-color: yellow;
+
+    transform: translateX(4px);
+}
+
+body:has(#about) #faq article h3 {
+    margin-top: 0;
+
+    color: yellow;
+}
+
+
+/*================================================*/
+/* DISCLAIMER                                     */
+/*================================================*/
+
+body:has(#about) #disclaimer {
+    border-top: 3px solid gold;
+}
+
+body:has(#about) #disclaimer article {
+    padding: 20px;
+
+    background-color: rgba(55, 45, 0, 0.35);
+
+    border: 1px solid gold;
+
+    border-radius: 8px;
+}
+
+
+/*================================================*/
+/* CREDITS                                        */
+/*================================================*/
+
+body:has(#about) #credits {
+    border-top: 3px solid yellow;
+}
+
+body:has(#about) #credits ul {
+    padding-left: 25px;
+}
+
+body:has(#about) #credits li {
+    margin-bottom: 10px;
+
+    color: white;
+}
+
+body:has(#about) #credits a {
+    color: yellow;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+body:has(#about) #credits a:hover {
+    color: white;
+}
+
+
+/*================================================*/
+/* CONTINUE LEARNING                              */
+/*================================================*/
+
+body:has(#about) #continue-learning {
+    border-top: 3px solid yellow;
+
+    text-align: center;
+}
+
+body:has(#about) #continue-learning ul {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+
+    max-width: 850px;
+
+    margin: 25px auto;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+body:has(#about) #continue-learning li a {
+    display: block;
+
+    padding: 13px;
+
+    color: white;
+
+    background-color: rgba(25, 25, 25, 0.9);
+
+    border: 1px solid darkgray;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    transition:
+        color 0.3s ease,
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+body:has(#about) #continue-learning li a:hover {
+    color: black;
+
+    background-color: yellow;
+
+    border-color: yellow;
+
+    transform: translateY(-3px);
+}
+
+
+/*================================================*/
+/* BACK TO TOP LINKS                              */
+/*================================================*/
+
+body:has(#about) a[href="#top"] {
+    display: none;
+}
+
+
+/*================================================*/
+/* FOOTER                                         */
+/*================================================*/
+
+body:has(#about) footer {
+    padding: 40px 20px;
+
+    text-align: center;
+
+    color: white;
+
+    background-color: black;
+
+    border-top: 2px solid yellow;
+}
+
+body:has(#about) footer p {
+    max-width: 850px;
+
+    margin: 10px auto;
+}
+
+body:has(#about) footer a {
+    color: yellow;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+
+/*================================================*/
+/* ANIMATIONS                                     */
+/*================================================*/
+
+@keyframes aboutFadeIn {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes aboutSectionAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+/*================================================*/
+/* MOBILE                                         */
+/*================================================*/
+
+@media (max-width: 700px) {
+
+    body:has(#about) {
+        background-attachment: scroll;
+    }
+
+
+    body:has(#about) header {
+        padding: 25px 20px;
+    }
+
+
+    body:has(#about) header h1 {
+        font-size: 2.1rem;
+    }
+
+
+    body:has(#about) > nav {
+        padding: 15px 10px;
+
+        gap: 4px;
+    }
+
+
+    body:has(#about) > nav a {
+        padding: 8px;
+
+        font-size: 0.85rem;
+    }
+
+
+    body:has(#about) #introduction {
+        min-height: 600px;
+
+        padding: 55px 25px;
+
+        background-color: rgba(0, 0, 0, 0.7);
+    }
+
+
+    body:has(#about) #introduction h2 {
+        font-size: 2.4rem;
+    }
+
+
+    body:has(#about) #table-of-contents {
+        width: 92%;
+
+        padding: 25px 20px;
+    }
+
+
+    body:has(#about) #table-of-contents ol {
+        grid-template-columns: 1fr;
+    }
+
+
+    body:has(#about) main > section:not(#introduction):not(#table-of-contents) {
+        width: 92%;
+
+        padding: 25px 20px;
+    }
+
+
+    body:has(#about) #what-you-find {
+        display: block;
+    }
+
+
+    body:has(#about) #what-you-find article {
+        margin-bottom: 18px;
+    }
+
+
+    body:has(#about) #continue-learning ul {
+        grid-template-columns: 1fr;
+    }
+
+
+    body:has(#about) #contact-form {
+        padding: 22px 18px;
+    }
+
+
+    body:has(#about) #contact-form button {
+        width: 100%;
+
+        margin: 5px 0;
+    }
+}

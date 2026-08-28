@@ -1,0 +1,1043 @@
+/*================================================*/
+/* NUTRITION & HYDRATION PAGE                    */
+/* This section is specifically for                */
+/* nutrition-hydration.html                       */
+/*================================================*/
+
+
+/*================================================*/
+/* GENERAL NUTRITION PAGE                         */
+/*================================================*/
+
+body:has(#hero) {
+    margin: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+/*================================================*/
+/* HEADER                                         */
+/*================================================*/
+
+body:has(#hero) header {
+    position: relative;
+    z-index: 10;
+
+    background-color: black;
+
+    padding: 25px 5%;
+
+    text-align: center;
+
+    border-bottom: 2px solid darkgreen;
+}
+
+
+body:has(#hero) header h1 {
+    margin: 0;
+
+    color: yellow;
+
+    font-size: 2.8rem;
+
+    letter-spacing: 2px;
+}
+
+
+body:has(#hero) header p {
+    margin: 10px 0 20px;
+
+    color: white;
+
+    font-size: 1rem;
+}
+
+
+/*================================================*/
+/* TOP NAVIGATION                                 */
+/*================================================*/
+
+body:has(#hero) nav {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 6px;
+}
+
+
+body:has(#hero) nav a {
+    display: inline-block;
+
+    padding: 10px 12px;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+
+body:has(#hero) nav a:hover {
+    color: black;
+
+    background-color: yellow;
+
+    transform: translateY(-3px);
+}
+
+
+/*================================================*/
+/* HERO                                           */
+/*================================================*/
+
+body:has(#hero) #hero {
+    position: relative;
+
+    min-height: 520px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.82)
+        ),
+        url("nutiimage.WebP");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+}
+
+
+body:has(#hero) #hero h2 {
+    margin: 0 0 20px;
+
+    color: yellow;
+
+    font-size: 3rem;
+}
+
+
+body:has(#hero) #hero p {
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    color: white;
+
+    font-size: 1.1rem;
+
+    line-height: 1.8;
+}
+
+
+/*================================================*/
+/* HEALTH TIP                                     */
+/*================================================*/
+
+body:has(#health-tip) #health-tip {
+    width: min(950px, 90%);
+
+    margin: 45px auto;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background-color: rgba(0, 60, 0, 0.35);
+
+    border: 1px solid darkgreen;
+
+    border-radius: 12px;
+}
+
+
+body:has(#health-tip) #health-tip h2 {
+    margin-top: 0;
+
+    color: yellow;
+}
+
+
+body:has(#health-tip) #health-tip p {
+    line-height: 1.7;
+}
+
+
+/*================================================*/
+/* TABLE OF CONTENTS                              */
+/*================================================*/
+
+body:has(#six-classes-of-food) #table-of-contents {
+    width: min(1100px, 90%);
+
+    margin: 0 auto 55px;
+
+    padding: 35px;
+
+    background-color: rgba(0, 0, 0, 0.82);
+
+    border: 1px solid darkgreen;
+
+    border-radius: 14px;
+}
+
+
+body:has(#six-classes-of-food) #table-of-contents h2 {
+    color: yellow;
+
+    text-align: center;
+
+    margin-top: 0;
+}
+
+
+body:has(#six-classes-of-food) #table-of-contents .nutrition-contents-list {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    grid-template-rows: repeat(7, auto);
+
+    grid-auto-flow: column;
+
+    column-gap: 25px;
+
+    row-gap: 12px;
+
+    margin: 0;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+
+body:has(#six-classes-of-food) #table-of-contents .nutrition-contents-list li {
+    margin: 0;
+}
+
+
+body:has(#six-classes-of-food) #table-of-contents .nutrition-contents-list a {
+    display: block;
+
+    padding: 12px 14px;
+
+    color: white;
+
+    background-color: rgba(25, 25, 25, 0.9);
+
+    border: 1px solid gray;
+
+    border-radius: 7px;
+
+    text-decoration: none;
+
+    line-height: 1.4;
+
+    transition: all 0.3s ease;
+}
+
+
+body:has(#six-classes-of-food) #table-of-contents .nutrition-contents-list a:hover {
+    color: black;
+
+    background-color: yellow;
+
+    border-color: yellow;
+
+    transform: translateX(4px);
+}
+
+
+/*================================================*/
+/* ALL MAIN CONTENT SECTIONS                      */
+/*================================================*/
+
+body:has(#hero) main > section {
+    width: min(1100px, 90%);
+
+    margin: 0 auto 55px;
+
+    padding: 35px;
+
+    background-color: rgba(0, 0, 0, 0.80);
+
+    border-left: 4px solid darkgreen;
+
+    border-radius: 12px;
+
+    scroll-margin-top: 30px;
+}
+
+
+/*================================================*/
+/* SECTION HEADINGS                               */
+/*================================================*/
+
+body:has(#hero) main > section h2 {
+    margin-top: 0;
+
+    color: yellow;
+
+    font-size: 2rem;
+}
+
+
+body:has(#hero) main > section h2::after {
+    content: "";
+
+    display: block;
+
+    width: 80px;
+
+    height: 3px;
+
+    margin-top: 10px;
+
+    background-color: darkgreen;
+}
+
+
+body:has(#hero) main > section h3 {
+    color: gold;
+
+    margin-top: 25px;
+}
+
+
+/*================================================*/
+/* NORMAL TEXT                                    */
+/*================================================*/
+
+body:has(#hero) main > section p {
+    color: white;
+
+    line-height: 1.8;
+}
+
+
+/*================================================*/
+/* LISTS                                          */
+/*================================================*/
+
+body:has(#hero) main > section ul,
+body:has(#hero) main > section ol {
+    padding-left: 25px;
+}
+
+
+body:has(#hero) main > section li {
+    margin-bottom: 10px;
+
+    line-height: 1.7;
+}
+
+
+body:has(#hero) main > section li::marker {
+    color: yellow;
+}
+
+
+/*================================================*/
+/* SIX CLASSES OF FOOD                            */
+/*================================================*/
+
+body:has(#six-classes-of-food) #six-classes-of-food {
+    border-left-color: darkgreen;
+}
+
+
+body:has(#six-classes-of-food) #six-classes-of-food ul {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+
+    padding-left: 0;
+
+    list-style: none;
+}
+
+
+body:has(#six-classes-of-food) #six-classes-of-food li {
+    padding: 20px;
+
+    margin: 0;
+
+    background-color: rgba(20, 20, 20, 0.9);
+
+    border: 1px solid gray;
+
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+
+
+body:has(#six-classes-of-food) #six-classes-of-food li:hover {
+    border-color: yellow;
+
+    transform: translateY(-4px);
+}
+
+
+/*================================================*/
+/* BENEFITS OF HEALTHY EATING                    */
+/*================================================*/
+
+body:has(#benefits-of-healthy-eating) #benefits-of-healthy-eating li {
+    padding: 8px 0;
+}
+
+
+/*================================================*/
+/* WATER SECTION                                  */
+/*================================================*/
+
+body:has(#importance-of-water) #importance-of-water {
+    border-left-color: darkgreen;
+
+    background-color: rgba(0, 50, 0, 0.45);
+}
+
+
+body:has(#daily-water-intake) #daily-water-intake {
+    border-left-color: darkgreen;
+}
+
+body:has(#daily-water-intake) #daily-water-intake ~ a{
+    border-left-color: darkgreen;
+}
+
+
+/*================================================*/
+/* NUTRITION TABLES                               */
+/*================================================*/
+
+body:has(#six-classes-of-food) main table {
+    width: 100%;
+
+    margin: 28px 0 34px;
+
+    border-collapse: collapse;
+
+    border-spacing: 0;
+
+    background-color: rgba(10, 10, 10, 0.55);
+}
+
+
+body:has(#six-classes-of-food) main table th,
+body:has(#six-classes-of-food) main table td {
+    padding: 15px 16px;
+
+    text-align: left;
+
+    vertical-align: top;
+
+    line-height: 1.55;
+
+    border: 0;
+
+    border-bottom: 1px solid rgba(128, 128, 128, 0.45);
+}
+
+
+body:has(#six-classes-of-food) main table th {
+    color: black;
+
+    background-color: yellow;
+
+    font-weight: bold;
+
+    border-bottom: 2px solid darkgreen;
+}
+
+
+body:has(#six-classes-of-food) main table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+
+body:has(#six-classes-of-food) main table tbody tr:nth-child(even) td {
+    background-color: rgba(35, 35, 35, 0.55);
+}
+
+
+/*================================================*/
+/* URINE COLOUR GUIDE                             */
+/*================================================*/
+
+body:has(#urine-colour-guide) #urine-colour-guide {
+    overflow-x: auto;
+}
+
+
+body:has(#urine-colour-guide) #urine-colour-guide table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 25px;
+}
+
+
+body:has(#urine-colour-guide) #urine-colour-guide th {
+    padding: 14px;
+
+    color: black;
+
+    background-color: yellow;
+
+    text-align: left;
+}
+
+
+body:has(#urine-colour-guide) #urine-colour-guide td {
+    padding: 14px;
+
+    color: white;
+
+    border: 0;
+
+    border-bottom: 1px solid rgba(128, 128, 128, 0.45);
+}
+
+
+body:has(#urine-colour-guide) #urine-colour-guide tr:nth-child(even) td {
+    background-color: rgba(35, 35, 35, 0.8);
+}
+
+/*================================================*/
+/* URINE COLOUR CHART                             */
+/*================================================*/
+
+#urine-colour-guide .urine-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin: 30px 0;
+}
+
+
+#urine-colour-guide .urine-level {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 16px 20px;
+
+    background-color: rgba(20, 20, 20, 0.9);
+
+    border: 1px solid gray;
+
+    border-radius: 10px;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+
+
+#urine-colour-guide .urine-colour {
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    border: 2px solid white;
+}
+
+/* Urine chart heading */
+
+#urine-colour-guide .urine-chart-title {
+    margin: 0 0 22px;
+
+    color: yellow;
+
+    text-align: center;
+
+    font-size: 2rem;
+}
+
+
+/* Urine colours */
+
+#urine-colour-guide .level-1 .urine-colour {
+    background-color: lightyellow;
+}
+
+
+#urine-colour-guide .level-2 .urine-colour {
+    background-color: yellow;
+}
+
+
+#urine-colour-guide .level-3 .urine-colour {
+    background-color: gold;
+}
+
+
+#urine-colour-guide .level-4 .urine-colour {
+    background-color: darkgoldenrod;
+}
+
+
+#urine-colour-guide .level-5 .urine-colour {
+    background-color: darkorange;
+}
+
+
+#urine-colour-guide .urine-level strong {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: yellow;
+
+    font-size: 1.05rem;
+}
+
+
+#urine-colour-guide .urine-level p {
+    margin: 0;
+
+    color: white;
+
+    line-height: 1.5;
+}
+
+
+
+
+
+/* Mobile */
+
+@media (max-width: 650px) {
+
+    #urine-colour-guide .urine-level {
+        align-items: flex-start;
+
+        padding: 14px;
+    }
+
+    #urine-colour-guide .urine-colour {
+        width: 45px;
+        height: 45px;
+    }
+
+}
+
+
+/*================================================*/
+/* HEALTHY FOOD GROUPS                            */
+/*================================================*/
+
+body:has(#healthy-food-groups) #healthy-food-groups ul {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+
+    padding-left: 0;
+
+    list-style: none;
+}
+
+
+body:has(#healthy-food-groups) #healthy-food-groups li {
+    padding: 18px;
+
+    margin: 0;
+
+    background-color: rgba(20, 20, 20, 0.9);
+
+    border: 1px solid gray;
+
+    border-radius: 8px;
+}
+
+
+/*================================================*/
+/* FOOD SWAPS                                     */
+/*================================================*/
+
+body:has(#healthy-food-swaps) #healthy-food-swaps,
+body:has(#healthy-drink-swaps) #healthy-drink-swaps {
+    border-left-color: darkgreen;
+}
+
+
+body:has(#healthy-food-swaps) #healthy-food-swaps ul,
+body:has(#healthy-drink-swaps) #healthy-drink-swaps ul {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+
+    padding-left: 0;
+
+    list-style: none;
+}
+
+
+body:has(#healthy-food-swaps) #healthy-food-swaps li,
+body:has(#healthy-drink-swaps) #healthy-drink-swaps li {
+    padding: 18px;
+
+    margin: 0;
+
+    background-color: rgba(20, 20, 20, 0.9);
+
+    border: 1px solid gray;
+
+    border-radius: 8px;
+}
+
+
+/*================================================*/
+/* PORTION SIZE GUIDE                             */
+/*================================================*/
+
+body:has(#portion-size-guide) #portion-size-guide {
+    border-left-color: gold;
+}
+
+
+body:has(#portion-size-guide) #portion-size-guide strong {
+    color: yellow;
+}
+
+
+/*================================================*/
+/* HEALTHY PLATE GUIDE                            */
+/*================================================*/
+
+body:has(#healthy-plate-guide) #healthy-plate-guide {
+    border-left-color: darkgreen;
+}
+
+
+body:has(#healthy-plate-guide) #healthy-plate-guide strong {
+    color: yellow;
+}
+
+
+/*================================================*/
+/* HOW TO EAT PROPERLY                            */
+/*================================================*/
+
+body:has(#how-to-eat-properly) #how-to-eat-properly li {
+    padding: 8px 0;
+}
+
+
+/*================================================*/
+/* FOODS TO LIMIT                                 */
+/*================================================*/
+
+body:has(#foods-to-limit) #foods-to-limit {
+    border-left-color: gold;
+}
+
+
+body:has(#foods-to-limit) #foods-to-limit li {
+    padding: 7px 0;
+}
+
+
+/*================================================*/
+/* HEALTHY EATING TIPS                            */
+/*================================================*/
+
+body:has(#healthy-eating-tips) #healthy-eating-tips li {
+    padding: 7px 0;
+}
+
+
+/*================================================*/
+/* FAQ                                            */
+/*================================================*/
+
+body:has(#nutrition-faq) #nutrition-faq details {
+    margin-bottom: 12px;
+
+    padding: 18px;
+
+    background-color: rgba(20, 20, 20, 0.9);
+
+    border: 1px solid gray;
+
+    border-radius: 8px;
+}
+
+
+body:has(#nutrition-faq) #nutrition-faq summary {
+    color: yellow;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+body:has(#nutrition-faq) #nutrition-faq details p {
+    margin-top: 15px;
+}
+
+
+/*================================================*/
+/* DID YOU KNOW                                   */
+/*================================================*/
+
+body:has(#did-you-know) #did-you-know {
+    background-color: rgba(0, 70, 0, 0.35);
+
+    border-left-color: lightgreen;
+}
+
+
+/*================================================*/
+/* COMMON MISTAKE                                */
+/*================================================*/
+
+body:has(#common-mistake) #common-mistake {
+    border-left-color: gold;
+
+    background-color: rgba(60, 50, 0, 0.3);
+}
+
+
+/*================================================*/
+/* TODAY'S CHALLENGE                              */
+/*================================================*/
+
+body:has(#todays-challenge) #todays-challenge {
+    border-left-color: yellow;
+
+    background-color: rgba(60, 60, 0, 0.25);
+}
+
+
+body:has(#todays-challenge) #todays-challenge h2 {
+    color: yellow;
+}
+
+
+/*================================================*/
+/* NUTRITION FACT OF THE DAY                     */
+/*================================================*/
+
+body:has(#nutrition-fact-of-the-day) #nutrition-fact-of-the-day {
+    border-left-color: lightgreen;
+
+    background-color: rgba(0, 60, 0, 0.35);
+}
+
+
+/*================================================*/
+/* CONTINUE LEARNING                              */
+/*================================================*/
+
+body:has(#continue-learning) #continue-learning {
+    text-align: center;
+
+    border-left-color: darkgreen;
+}
+
+
+body:has(#continue-learning) #continue-learning a {
+    color: yellow;
+
+    font-weight: bold;
+
+    transition: color 0.3s ease;
+}
+
+
+body:has(#continue-learning) #continue-learning a:hover {
+    color: white;
+}
+
+
+
+/*================================================*/
+/* FOOTER                                         */
+/*================================================*/
+
+body:has(#hero) footer {
+    padding: 30px 20px;
+
+    text-align: center;
+
+    color: white;
+
+    background-color: black;
+
+    border-top: 2px solid darkgreen;
+}
+
+
+body:has(#hero) footer p {
+    margin: 7px 0;
+}
+
+
+body:has(#hero) footer p:last-child {
+    color: yellow;
+}
+
+
+/*================================================*/
+/* TEXT SELECTION                                 */
+/*================================================*/
+
+body:has(#hero) ::selection {
+    color: black;
+
+    background-color: yellow;
+}
+
+
+/*================================================*/
+/* TABLET                                        */
+/*================================================*/
+
+@media (max-width: 900px) {
+
+    body:has(#six-classes-of-food) #table-of-contents .nutrition-contents-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        grid-template-rows: none;
+
+        grid-auto-flow: row;
+    }
+
+
+    body:has(#table-of-contents) #table-of-contents ul {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    body:has(#six-classes-of-food) #six-classes-of-food ul {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    body:has(#healthy-food-groups) #healthy-food-groups ul {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    body:has(#healthy-food-swaps) #healthy-food-swaps ul,
+    body:has(#healthy-drink-swaps) #healthy-drink-swaps ul {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/*================================================*/
+/* MOBILE                                        */
+/*================================================*/
+
+@media (max-width: 650px) {
+
+    body:has(#hero) header h1 {
+        font-size: 2.2rem;
+    }
+
+
+    body:has(#hero) nav {
+        gap: 4px;
+    }
+
+
+    body:has(#hero) nav a {
+        padding: 8px;
+
+        font-size: 0.8rem;
+    }
+
+
+    body:has(#hero) #hero {
+        min-height: 430px;
+
+        padding: 40px 20px;
+
+        background-attachment: scroll;
+    }
+
+
+    body:has(#hero) #hero h2 {
+        font-size: 2.1rem;
+    }
+
+
+    body:has(#hero) #hero p {
+        font-size: 0.95rem;
+    }
+
+
+    body:has(#table-of-contents) #table-of-contents,
+    body:has(#hero) main > section {
+        width: 92%;
+
+        padding: 25px 20px;
+    }
+
+
+    body:has(#six-classes-of-food) #table-of-contents .nutrition-contents-list {
+        grid-template-columns: 1fr;
+
+        grid-template-rows: none;
+
+        grid-auto-flow: row;
+    }
+
+
+    body:has(#table-of-contents) #table-of-contents ul,
+    body:has(#six-classes-of-food) #six-classes-of-food ul,
+    body:has(#healthy-food-groups) #healthy-food-groups ul,
+    body:has(#healthy-food-swaps) #healthy-food-swaps ul,
+    body:has(#healthy-drink-swaps) #healthy-drink-swaps ul {
+        grid-template-columns: 1fr;
+    }
+
+
+    body:has(#hero) main > section h2 {
+        font-size: 1.7rem;
+    }
+
+}

@@ -1,0 +1,672 @@
+/*================================================*/
+/* SLEEP & MENTORSHIP PAGE                        */
+/*================================================*/
+
+/*------------------------------*/
+/* GENERAL                      */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) {
+    margin: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+/*------------------------------*/
+/* HEADER                       */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) header {
+    background-color: black;
+    padding: 25px 5%;
+    border-bottom: 2px solid darkgreen;
+}
+
+body:has(#benefits-of-sleep) header h1 {
+    margin: 0;
+
+    color: yellow;
+
+    text-align: center;
+
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+}
+
+body:has(#benefits-of-sleep) header p {
+    color: white;
+    margin: 10px 0 20px;
+    text-align:center;
+}
+
+
+/*------------------------------*/
+/* TOP NAVIGATION               */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+body:has(#benefits-of-sleep) header nav a {
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    padding: 10px 12px;
+
+    border-radius: 5px;
+
+    transition: 0.3s ease;
+}
+
+body:has(#benefits-of-sleep) header nav a:hover {
+    color: black;
+    background-color: yellow;
+
+    transform: translateY(-2px);
+}
+
+
+/*------------------------------*/
+/* HERO                         */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) #hero {
+    min-height: 520px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.88)
+        ),
+        url("sleep.WebP");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body:has(#benefits-of-sleep) #hero h2 {
+    color: yellow;
+
+    font-size: 3rem;
+
+    margin-bottom: 20px;
+}
+
+body:has(#benefits-of-sleep) #hero article {
+    max-width: 850px;
+}
+
+body:has(#benefits-of-sleep) #hero p {
+    color: white;
+
+    line-height: 1.8;
+
+    font-size: 1.05rem;
+}
+
+
+/*------------------------------*/
+/* TABLE OF CONTENTS            */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) #table-of-contents {
+    width: min(1100px, 90%);
+
+    margin: 45px auto 55px;
+
+    padding: 35px;
+
+    background-color: rgba(0, 0, 0, 0.82);
+
+    border: 1px solid darkgreen;
+
+    border-radius: 14px;
+}
+
+body:has(#benefits-of-sleep) #table-of-contents h2 {
+    color: yellow;
+
+    text-align: center;
+}
+
+body:has(#benefits-of-sleep) #table-of-contents ol {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    grid-template-rows: repeat(8, auto);
+
+    grid-auto-flow: column;
+
+    column-gap: 25px;
+
+    row-gap: 12px;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+body:has(#benefits-of-sleep) #table-of-contents li {
+    margin: 0;
+}
+
+body:has(#benefits-of-sleep) #table-of-contents a {
+    display: block;
+
+    padding: 13px 16px;
+
+    color: white;
+
+    text-decoration: none;
+
+    background-color: rgba(25, 25, 25, 0.9);
+
+    border: 1px solid gray;
+
+    border-radius: 7px;
+
+    transition: 0.3s ease;
+}
+
+body:has(#benefits-of-sleep) #table-of-contents a:hover {
+    color: black;
+
+    background-color: yellow;
+
+    border-color: yellow;
+
+    transform: translateX(5px);
+}
+
+
+/*------------------------------*/
+/* MAIN SECTIONS                */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) main > section:not(#hero):not(#table-of-contents) {
+    width: min(1100px, 90%);
+
+    margin: 0 auto 55px;
+
+    padding: 35px;
+
+    background-color: rgba(0, 0, 0, 0.80);
+
+    border-left: 4px solid darkgreen;
+
+    border-radius: 12px;
+
+    scroll-margin-top: 30px;
+}
+
+
+/*------------------------------*/
+/* HEADINGS                     */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) main > section h2 {
+    color: yellow;
+
+    font-size: 2rem;
+
+    margin-top: 0;
+}
+
+body:has(#benefits-of-sleep) main > section h2::after {
+    content: "";
+
+    display: block;
+
+    width: 80px;
+
+    height: 3px;
+
+    margin-top: 10px;
+
+    background-color: darkgreen;
+}
+
+body:has(#benefits-of-sleep) main > section h3 {
+    color: gold;
+
+    margin-top: 25px;
+}
+
+body:has(#benefits-of-sleep) main > section h4 {
+    color: lightgreen;
+}
+
+
+/*------------------------------*/
+/* TEXT                         */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) main > section p {
+    color: white;
+
+    line-height: 1.8;
+}
+
+
+/*------------------------------*/
+/* LISTS                        */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) main > section ul,
+body:has(#benefits-of-sleep) main > section ol {
+    padding-left: 25px;
+}
+
+body:has(#benefits-of-sleep) main > section li {
+    margin-bottom: 10px;
+
+    line-height: 1.7;
+}
+
+body:has(#benefits-of-sleep) main > section li::marker {
+    color: yellow;
+}
+
+
+/*------------------------------*/
+/* TABLES                       */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) main > section table {
+    width: 100%;
+
+    margin: 25px 0;
+
+    border-collapse: collapse;
+
+    background-color: rgba(10, 10, 10, 0.95);
+}
+
+body:has(#benefits-of-sleep) main > section caption {
+    padding: 12px;
+
+    color: yellow;
+
+    font-size: 1.2rem;
+
+    font-weight: bold;
+}
+
+body:has(#benefits-of-sleep) main > section th {
+    padding: 15px;
+
+    color: black;
+
+    background-color: yellow;
+
+    text-align: left;
+}
+
+body:has(#benefits-of-sleep) main > section td {
+    padding: 15px 16px;
+
+    color: white;
+
+    border: none;
+
+    border-bottom: 1px solid gray;
+
+    line-height: 1.6;
+}
+
+body:has(#benefits-of-sleep) main > section tbody tr:last-child td {
+    border-bottom: none;
+}
+
+body:has(#benefits-of-sleep) main > section tr:nth-child(even) td {
+    background-color: rgba(35, 35, 35, 0.8);
+}
+
+body:has(#benefits-of-sleep) main > section tr:hover td {
+    background-color: rgba(0, 70, 0, 0.4);
+}
+
+
+/*------------------------------*/
+/* SLEEP CYCLE                  */
+/*------------------------------*/
+
+body:has(#sleep-cycle) #sleep-cycle {
+    border-left-color: darkgreen;
+}
+
+body:has(#sleep-cycle) #sleep-cycle table {
+    text-align: center;
+}
+
+
+/*------------------------------*/
+/* SLEEP HABITS                 */
+/*------------------------------*/
+
+body:has(#sleep-habits) #sleep-habits {
+    border-left-color: lightgreen;
+
+    background-color: rgba(0, 50, 0, 0.25);
+}
+
+
+/*------------------------------*/
+/* BEDTIME ROUTINE              */
+/*------------------------------*/
+
+body:has(#bedtime-routine) #bedtime-routine {
+    border-left-color: darkgreen;
+}
+
+
+/*------------------------------*/
+/* SLEEP PROBLEMS               */
+/*------------------------------*/
+
+body:has(#sleep-problems) #sleep-problems {
+    border-left-color: gold;
+}
+
+
+/*------------------------------*/
+/* SLEEP MYTHS                  */
+/*------------------------------*/
+
+body:has(#sleep-myths) #sleep-myths {
+    border-left-color: gold;
+}
+
+body:has(#sleep-myths) #sleep-myths table {
+    overflow: auto;
+}
+
+
+/*------------------------------*/
+/* MENTORSHIP                   */
+/*------------------------------*/
+
+body:has(#who-is-a-mentor) #who-is-a-mentor {
+    border-left-color: lightgreen;
+
+    background-color: rgba(0, 55, 0, 0.28);
+}
+
+body:has(#who-is-a-mentor) #who-is-a-mentor h2 {
+    color: yellow;
+}
+
+
+/*------------------------------*/
+/* MENTORSHIP ARTICLES          */
+/*------------------------------*/
+
+body:has(#who-is-a-mentor) #who-is-a-mentor article {
+    padding: 20px;
+
+    margin-bottom: 18px;
+
+    background-color: rgba(20, 20, 20, 0.85);
+
+    border: 1px solid gray;
+
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+body:has(#who-is-a-mentor) #who-is-a-mentor article:hover {
+    border-color: yellow;
+
+    transform: translateY(-2px);
+}
+
+
+/*------------------------------*/
+/* GOAL SETTING                 */
+/*------------------------------*/
+
+body:has(#goal-setting) #goal-setting {
+    border-left-color: gold;
+}
+
+
+/*------------------------------*/
+/* TIME MANAGEMENT              */
+/*------------------------------*/
+
+body:has(#time-management) #time-management {
+    border-left-color: darkgreen;
+}
+
+
+/*------------------------------*/
+/* STUDY TIPS                   */
+/*------------------------------*/
+
+body:has(#study-tips) #study-tips {
+    border-left-color: lightgreen;
+}
+
+
+/*------------------------------*/
+/* MOTIVATION & DISCIPLINE      */
+/*------------------------------*/
+
+body:has(#motivation-vs-discipline) #motivation-vs-discipline {
+    border-left-color: gold;
+}
+
+
+/*------------------------------*/
+/* POSITIVE MINDSET             */
+/*------------------------------*/
+
+body:has(#positive-mindset) #positive-mindset {
+    border-left-color: lightgreen;
+}
+
+
+/*------------------------------*/
+/* BEDTIME CHECKLIST            */
+/*------------------------------*/
+
+body:has(#before-bed-checklist) #before-bed-checklist {
+    border-left-color: darkgreen;
+}
+
+body:has(#before-bed-checklist) #before-bed-checklist label {
+    display: block;
+
+    padding: 12px 15px;
+
+    margin-bottom: 8px;
+
+    background-color: rgba(25, 25, 25, 0.9);
+
+    border: 1px solid gray;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+body:has(#before-bed-checklist) #before-bed-checklist label:hover {
+    border-color: yellow;
+}
+
+body:has(#before-bed-checklist) #before-bed-checklist input {
+    margin-right: 10px;
+
+    accent-color: green;
+}
+
+
+/*------------------------------*/
+/* QUOTES                       */
+/*------------------------------*/
+
+body:has(#daily-quote) #daily-quote,
+body:has(#sleep-tip) #sleep-tip {
+    text-align: center;
+
+    border-left-color: gold;
+}
+
+body:has(#daily-quote) blockquote,
+body:has(#sleep-tip) blockquote {
+    color: gold;
+
+    font-size: 1.2rem;
+
+    font-style: italic;
+
+    line-height: 1.8;
+
+    margin: 20px auto;
+
+    max-width: 800px;
+}
+
+/*================================================*/
+/* CONTINUE LEARNING                              */
+/*================================================*/
+
+body:has(#continue-learning) #continue-learning {
+    text-align: center;
+
+    border-left-color: darkgreen;
+}
+
+
+body:has(#continue-learning) #continue-learning a {
+    color: yellow;
+
+    font-weight: bold;
+
+    transition: color 0.3s ease;
+}
+
+
+body:has(#continue-learning) #continue-learning a:hover {
+    color: white;
+}
+
+
+
+/*------------------------------*/
+/* FOOTER                       */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) footer {
+    padding: 40px 20px;
+
+    margin-top: 60px;
+
+    text-align: center;
+
+    background-color: black;
+
+    border-top: 2px solid darkgreen;
+}
+
+body:has(#benefits-of-sleep) footer p {
+    color: white;
+}
+
+
+/*------------------------------*/
+/* TEXT SELECTION               */
+/*------------------------------*/
+
+body:has(#benefits-of-sleep) ::selection {
+    color: black;
+
+    background-color: yellow;
+}
+
+
+/*------------------------------*/
+/* MOBILE                      */
+/*------------------------------*/
+
+@media (max-width: 650px) {
+
+    body:has(#benefits-of-sleep) header h1 {
+        font-size: 2.2rem;
+    }
+
+    body:has(#benefits-of-sleep) header nav a {
+        padding: 8px;
+
+        font-size: 0.8rem;
+    }
+
+    body:has(#benefits-of-sleep) #hero {
+        min-height: 430px;
+
+        padding: 40px 20px;
+
+        background-attachment: scroll;
+    }
+
+    body:has(#benefits-of-sleep) #hero h2 {
+        font-size: 2.1rem;
+    }
+
+    body:has(#benefits-of-sleep) #table-of-contents {
+        width: 92%;
+
+        padding: 25px 20px;
+    }
+
+    body:has(#benefits-of-sleep) #table-of-contents ol {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        grid-auto-flow: row;
+    }
+
+    body:has(#benefits-of-sleep) main > section:not(#hero):not(#table-of-contents) {
+        width: 92%;
+
+        padding: 25px 20px;
+    }
+
+    body:has(#benefits-of-sleep) main > section h2 {
+        font-size: 1.7rem;
+    }
+
+    body:has(#benefits-of-sleep) main > section table {
+        display: block;
+
+        overflow-x: auto;
+
+        white-space: nowrap;
+    }
+}
