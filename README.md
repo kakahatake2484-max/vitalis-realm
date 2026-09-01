@@ -105,7 +105,7 @@ vitalis-realm/
 
 The completed Vitalis Realm website can be accessed here:
 
-**https://kakahatake2484-max.github.io/vitalis-realm/**
+**https://vitalis-realm.vercel.app/**
 
 ### GitHub Repository
 
