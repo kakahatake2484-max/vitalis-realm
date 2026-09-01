@@ -20,7 +20,7 @@ Information can often be scattered across different websites, making it difficul
 
 ## Our Solution
 
-Vitalis Realm provides a single platform where users can explore different areas of healthy living.
+VitalisRealm provides a single platform where users can explore different areas of healthy living.
 
 The website presents health and fitness information in a simple and organized way, while interactive features help users engage with the content rather than simply reading it.
 
