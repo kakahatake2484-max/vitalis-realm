@@ -1,10 +1,10 @@
-# Vitalis Realm 
+# VitalisRealm 
 
 ## About the Project
 
-**Vitalis Realm** is a health and fitness website designed to help people learn about healthy living and make better everyday lifestyle choices.
+**VitalisRealm** is a health and fitness website designed to help people learn about healthy living and make better everyday lifestyle choices.
 
-The website brings important health and wellness information together in one accessible platform. It covers areas such as **nutrition, hydration, physical exercise, sleep, and general wellness**, while also providing interactive features that make learning more engaging.
+The website brings important health and wellness information together in one accessible platform. It covers areas such as **nutrition, hydration, physical exercise, sleep, posture, and general wellness**, while also providing interactive features that make learning more engaging.
 
 The project was developed as a software-based project for the **NDLC CloudNotte Competition**.
 
@@ -12,7 +12,7 @@ The project was developed as a software-based project for the **NDLC CloudNotte 
 
 ## Problem Being Addressed
 
-Many people want to live healthier lifestyles but may not know where to find simple, organized, and easy-to-understand information about nutrition, exercise, hydration, sleep, and other aspects of wellness.
+Many people want to live healthier lifestyles but may not know where to find simple, organized, and easy-to-understand information about nutrition, exercise, hydration, sleep, posture, and other aspects of wellness.
 
 Information can often be scattered across different websites, making it difficult for users to find everything they need in one place.
 
@@ -44,6 +44,12 @@ It is designed to encourage users to stay active and develop healthy exercise ha
 
 The website provides information about the importance of sleep and maintaining a healthy lifestyle.
 
+### 🧍 Posture & Ergonomics
+
+The Posture & Ergonomics section provides information about maintaining good posture and developing healthier habits while sitting, standing, studying, and carrying out everyday activities.
+
+It helps users understand the importance of proper body positioning and ergonomics in their daily lives.
+
 ### 🧮 Calorie Calculator
 
 Vitalis Realm includes a calorie-related calculator that allows users to interact with the website and obtain a personalized result based on the information they provide.
@@ -62,7 +68,7 @@ Users can:
 
 1. Open the Vitalis Realm website.
 2. Navigate through the available pages and sections.
-3. Read information about nutrition, hydration, exercise, sleep, and wellness.
+3. Read information about nutrition, hydration, exercise, sleep, posture and wellness.
 4. Use the available interactive tools.
 5. Take quizzes to test their knowledge.
 6. Use the calorie calculator where available.
@@ -150,7 +156,7 @@ Possible future improvements to Vitalis Realm include:
 
 ## Project Information
 
-**Project Name:** Vitalis Realm
+**Project Name:** VitalisRealm
 **Project Type:** Health & Fitness Website
 **Developed For:** NDLC CloudNotte Competition
 **Technologies:** HTML5, CSS3, JavaScript
