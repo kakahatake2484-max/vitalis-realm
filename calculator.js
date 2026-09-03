@@ -394,6 +394,23 @@ calculatePace.addEventListener("click", function () {
 
 
 /* =========================================================
+   TIMER SOUND
+   ========================================================= */
+
+const timerSound =
+    document.getElementById("timerSound");
+
+
+function playTimerSound() {
+
+    timerSound.currentTime = 0;
+
+    timerSound.play();
+
+}
+
+
+/* =========================================================
    7. WORKOUT TIMER
    ========================================================= */
 
@@ -558,7 +575,13 @@ startTimer.addEventListener("click", function () {
 
                 updateTimerDisplay();
 
-                return;
+                if (remainingSeconds === 0) {
+
+                    playTimerSound();
+
+                }
+
+            return;
 
             }
 
